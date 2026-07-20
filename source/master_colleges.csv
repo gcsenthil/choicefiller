@@ -1,0 +1,424 @@
+college_code,college_name,address,city
+1,University Departments of Anna University Chennai - CEG Campus Sardar Patel Road Guindy Chennai 600 025,University Departments of Anna University Chennai - CEG Campus Sardar Patel Road Guindy Chennai 600 025,University Departments of Anna University Chennai - CEG Campus Sardar Patel Road Guindy Chennai 600 025
+2,University Departments of Anna University Chennai - ACT Campus Sardar Patel Road Guindy Chennai 600 025,University Departments of Anna University Chennai - ACT Campus Sardar Patel Road Guindy Chennai 600 025,University Departments of Anna University Chennai - ACT Campus Sardar Patel Road Guindy Chennai 600 025
+3,School of Architecture and Planning Anna University Chennai 600025,School of Architecture and Planning Anna University Chennai 600025,School of Architecture and Planning Anna University Chennai
+4,University Departments of Anna University Chennai - MIT Campus Chrompet Tambaram Taluk Chengalpattu District 600 044,University Departments of Anna University Chennai - MIT Campus Chrompet Tambaram Taluk Chengalpattu District 600 044,University Departments of Anna University Chennai - MIT Campus Chrompet Tambaram Taluk Chengalpattu  600 044
+5,Annamalai University Faculty of Engineering and Technology Annamalai nagar Cuddalore,Annamalai University Faculty of Engineering and Technology Annamalai nagar Cuddalore,Annamalai University Faculty of Engineering and Technology Annamalai nagar Cuddalore
+1013,University College of Engineering Villupuram Kakuppam Villupuram District 605103,University College of Engineering Villupuram Kakuppam Villupuram District 605103,University College of Engineering Villupuram Kakuppam Villupuram
+1014,University College of Engineering Tindivanam Melpakkam Tindivanam Villupuram District 604001,University College of Engineering Tindivanam Melpakkam Tindivanam Villupuram District 604001,University College of Engineering Tindivanam Melpakkam Tindivanam Villupuram
+1015,University College of Engineering Arni Arni to Devikapuram Road Thatchur Arni Thiruvannamalai District 632326,University College of Engineering Arni Arni to Devikapuram Road Thatchur Arni Thiruvannamalai District 632326,University College of Engineering Arni Arni to Devikapuram Road Thatchur Arni Thiruvannamalai
+1026,University College of Engineering Kancheepuram Ponnerikarai Campus NH4 Chennai-Bangalore Highway Karaipettai Village & Post Kancheepuram District 631552,University College of Engineering Kancheepuram Ponnerikarai Campus NH4 Chennai-Bangalore Highway Karaipettai Village & Post Kancheepuram District 631552,University College of Engineering Kancheepuram Ponnerikarai Campus NH4 Chennai-Bangalore Highway Karaipettai Village & Post Kancheepuram
+1101,Aalim Muhammed Salegh College of Engineering,"Aalim Muhammed Salegh College of Engineering, Nizara Educational Campus Muthapudupet, Avadi - IAF, Chennai-600055.",Chennai-.
+1102,Bhajarang Engineering College,"Bhajarang Engineering College, Ayathur Village, Veppampattu (R.S), Thiruvallur dist-602024.",Thiruvallur dist-.
+1106,Jaya Engineering College,"Jaya Engineering College, Prakash Nagar, Thiruninravur, Thiruvallur District, Chennai-602024.",Chennai-.
+1107,Jaya Institute of Technology,"Jaya Institute of Technology, Kanchipadi, Thiruvallur-Thiruthani NH Road, Thiruvallur Taluk & District-631204.",Thiruvallur Taluk & -.
+1110,Prathyusha Engineering College (Autonomous),"Prathyusha Engineering College (Autonomous), Poonamallee-Tiruvallur High Road, Aranvoyalkuppam, Tiruvallur-602025.",Tiruvallur-.
+1112,R.M.D. Engineering College (Autonomous),"R.M.D. Engineering College (Autonomous), R.S.M. Nagar, Gummidipoondi Taluk, Kavaraipettai, Thiruvallur-601206.",Thiruvallur-.
+1113,R.M.K. Engineering College (Autonomous),"R.M.K. Engineering College (Autonomous), R.S.M. Nagar, Kavaraipettai, Gummidipoondi Taluk, Thiruvallur-601206.",Thiruvallur-.
+1114,S.A. Engineering College (Autonomous),"S.A. Engineering College (Autonomous), Poonamallee- Avadi Road, Thiruverkadu Post, Tiruvallur, Chennai-600077.",Chennai-.
+1115,SriRam Engineering College,"SriRam Engineering College, Perumalpattu, Veppampattu R.S., Tiruvallur District, Chennai-602024.",Chennai-.
+1116,Sri Venkateswara College of Engineering and Technology,"Sri Venkateswara College of Engineering and Technology, Thirupachur, Thiruvallur Taluk & District-631203.",Thiruvallur Taluk & -.
+1118,Vel Tech Multi Tech Dr Rangarajan Dr Sakunthala Engineering College (Autonomous),"Vel Tech Multi Tech Dr Rangarajan Dr Sakunthala Engineering College (Autonomous), 42, Veltech Road, Avadi, Morai, Thiruvallur-600062.",Thiruvallur-.
+1120,Velammal Engineering College (Autonomous),"Velammal Engineering College (Autonomous), Velammal Nagar, Ambattur-Redhills Road, Surapet, Thiruvallur, Chennai-600066.",Chennai-.
+1122,Vel Tech High Tech Dr.Rangarajan Dr.Sakunthala Engineering College (Autonomous),"Vel Tech High Tech Dr.Rangarajan Dr.Sakunthala Engineering College (Autonomous), No. 60, Veltech Road, Avadi, Morai, Thiruvallur-600062.",Thiruvallur-.
+1123,Gojan School of Business and Technology,"Gojan School of Business and Technology, 80-Feet Road, Edapalayam, Red Hills, Thiruvallur, Chennai-600052.",Chennai-.
+1124,SAMS College of Engineering and Technology,"SAMS College of Engineering and Technology, 82,Panapakkam, Tirupathi Road, Uthukottai Taluk, Thiruvallur District-601102.",Thiruvallur -.
+1126,JNN Institute of Engineering (Autonomous),"JNN Institute of Engineering (Autonomous), Ushaa Garden, 90, Kannigaipair Village, Uthukottai Taluk, Thiruvallur-601102.",Thiruvallur-.
+1127,St. Peter's College of Engineering and Technology(Autonomous),"St. Peter's College of Engineering and Technology(Autonomous), College Road, Avadi Taluk, Thiruvallur District, Chennai-600054.",Chennai-.
+1128,R.M.K. College of Engineering and Technology (Autonomous),"R.M.K. College of Engineering and Technology (Autonomous), R.S.M. Nagar, Puduvoyal, Gummidipoondi Taluk, Thiruvallur District-601206.",Thiruvallur -.
+1133,Annai Veilankannis College of Engineering,"Annai Veilankannis College of Engineering, 33 Gandhi Road, Nedungundram, Chennai-600048.",Chennai-.
+1137,Annai Mira College of Engineering and Technology,"Annai Mira College of Engineering and Technology, Arappakkam Village, Arcot Road, Walaja Taluk, Vellore District-632517.",Vellore -.
+1140,Jeppiaar Institute of Technology (Autonomous),"Jeppiaar Institute of Technology (Autonomous), Jeppiaar Nagar, Kunnam Village,Sriperumbudur Taluk, Kanchipuram-631604.",Kanchipuram-.
+1149,St. Joseph's Institute of Technology (Autonomous),"St. Joseph's Institute of Technology (Autonomous), Jeppiaar Nagar, Old Mamallapuram Road, Kanchipuram, Chennai-600119.",Chennai-.
+1150,Sri Jayaram Institute of Engineering and Technology,"Sri Jayaram Institute of Engineering and Technology, 51 N,Elavur, 58 N Natham Village,Gumudipoondi Taluk, Thiruvallur District-601201.",Thiruvallur -.
+1202,DMI College of Engineering (Autonomous),"DMI College of Engineering (Autonomous), St.Joseph's Town,Mevalurkuppam B Village, Nazarethpet Post, Palanchur, Kanchipuram, Chennai-600123.",Chennai-.
+1203,MADRAS ENGINEERING COLLEGE,"MADRAS ENGINEERING COLLEGE, TAMBARAM ROAD, VELLARAI (CHENNAI METROPOLITAN AREA), SRIPERUMBUDUR TALUK, CHENNAI, KANCHIPURAM - 602105.",KANCHIPURAM - .
+1207,Kings Engineering College (Autonomous),"Kings Engineering College (Autonomous), Irungattukottai, Opp. Hyundai Car Company, Sriperumbudur, Kanchipuram-602117.",Kanchipuram-.
+1209,Pallavan College of Engineering,"Pallavan College of Engineering, Thimmasamudram, Kanchipuram -631502.",Kanchipuram -.
+1210,Panimalar Engineering College (Autonomous),"Panimalar Engineering College (Autonomous), Bangalore Trunk Road, NazarathPet, Varadharajapuram, Poonamallee, Thiruvallur (DT), Chennai-600123.",Chennai-.
+1211,Rajalakshmi Engineering College (Autonomous),"Rajalakshmi Engineering College (Autonomous), Rajalakshmi Nagar, Thandalam, Kanchipuram, Chennai-602105.",Chennai-.
+1212,Rajiv Gandhi College of Engineering,"Rajiv Gandhi College of Engineering, Nemili Village, Sriperumbudur, Kanchipuram-602105.",Kanchipuram-.
+1216,Saveetha Engineering College (Autonomous),"Saveetha Engineering College (Autonomous), Saveetha Nagar, Thandalam Post, Sriperumbudur Taluk, Kancheepuram District-602105.",Kancheepuram -.
+1217,Sree Sastha Institute of Engineering and Technology,"Sree Sastha Institute of Engineering and Technology, Chennai-Bangalore Highway, Chembarambakkam, Thiruvallur District, Chennai-600123.",Chennai-.
+1218,Sri Muthukumaran Institute of Technology,"Sri Muthukumaran Institute of Technology, Chikkarayapuram Near Mangadu, Kanchipuram, Chennai-600069.",Chennai-.
+1219,Sri Venkateswara College of Engineering (Autonomous),"Sri Venkateswara College of Engineering (Autonomous), Post Bag No.3, Pennalur, Sriperumbudur, Kanchipuram-602105.",Kanchipuram-.
+1221,Jaya College of Engineering and Technology,"Jaya College of Engineering and Technology, Poonamallee By Pass Road, Parivakkam, Chennai, Thiruvallur-600056.",Thiruvallur-.
+1222,P.B. College of Engineering,"P.B. College of Engineering, Chennai-Bangalore High Way, Irungkattukottai, Sriperumbudur Taluk, Kancheepuram District, Chennai -602117.",Chennai -.
+1225,Loyola Institute of Technology,"Loyola Institute of Technology, Palanchur, Mevalurkuppam, B village, Nazarathpet Post, Sriperumpudur Taluk, Kanchipuram District, Chennai-600123.",Chennai-.
+1226,P.T.Lee Chengalvaraya Naicker College of Engineering and Technology,"P.T.Lee Chengalvaraya Naicker College of Engineering and Technology, Oovery, Veliyur Post, Kanchipuram District-631502.",Kanchipuram -.
+1228,Alpha College of Engineering,"Alpha College of Engineering, No.34, Udayavar Kovil Street, Thirumazhisai, Chennai-600124.",Chennai-.
+1229,Indira Institute of Engineering and Technology,"Indira Institute of Engineering and Technology, No.1, V.G.R Nagar, V.G.R Gardens, Pandur, Thiruvallur -631203.",Thiruvallur -.
+1230,Apollo Engineering College,"Apollo Engineering College, Mevaloorkuppam Valarpuram Post, Sriperumbudur Taluk, Kanchipuram District-602105.",Kanchipuram -.
+1232,ARM College of Engineering and Technology,"ARM College of Engineering and Technology, Sattamangalam,Maraimalainagar Post, Chengalpattu Taluk, Kanchipuram Dist-603209.",Kanchipuram Dist-.
+1233,Adhi College of Engineering and Technology,"Adhi College of Engineering and Technology, No. 6, Munu Adhi Nagar, Sankarapuram, Puliambakkam Post, Near Wallajabad Kancheepuram-631605.",Near Wallajabad Kancheepuram-.
+1235,Jei Mathaajee College of Engineering,"Jei Mathaajee College of Engineering, No.124, Vishakandikuppam Village, Siruvakkam Post, Kanchipuram-631552.",Kanchipuram-.
+1237,Velammal Institute of Technology,"Velammal Institute of Technology, Chennai - Kolkatta Highway, Pancheeti Village, Ponneri Taluk, Thiruvallur District-601204.",Thiruvallur -.
+1238,GRT Institute of Engineering and Technology (Autonomous),"GRT Institute of Engineering and Technology (Autonomous), GRT Mahalakshmi Nagar, Chennai-Tirupathi Highway, Tiruttani, Thiruvallur-631209.",Thiruvallur-.
+1241,T.J.S. Engineering College,"T.J.S. Engineering College, Peruvoyal, Near Kavaraipettai,Gummidipoondi Taluk,Thiruvallur District-601206.",Thiruvallur -.
+1243,ST. LOURDES ENGINEERING COLLEGE (Formerly Madha Institute of Engineering and Technology),"ST. LOURDES ENGINEERING COLLEGE (Formerly Madha Institute of Engineering and Technology), Irandaam Kattalai, Sadhananthapuram, Thandalam post, Chennai-600122.",Chennai-.
+1301,Mohamed Sathak A J College of Engineering (Autonomous),"Mohamed Sathak A J College of Engineering (Autonomous), #34, Rajiv Gandhi Road(OMR), IT Highway, Siruseri, Egattur, Chennai-603103.",Chennai-.
+1303,Anand Institute of Higher Technology,"Anand Institute of Higher Technology, Kalasalingam Nagar(Autonomous), Old Mahabalipuram Road, Kazhipattur Village, Chengalpattu Taluk, Kancheepuram District-603103.",Kancheepuram -.
+1304,Easwari Engineering College (Autonomous),"Easwari Engineering College (Autonomous), Bharathi Salai, Ramapuram, Chennai-600089.",Chennai-.
+1306,Jeppiaar Engineering College,"Jeppiaar Engineering College, Jeppiaar Nagar, Old Mammallapuram Road, Kanchipuram, Chennai-600119.",Chennai-.
+1307,Jerusalem College of Engineering (Autonomous),"Jerusalem College of Engineering (Autonomous), Velachery-Tambaram Main Road,Narayanapuram, Pallikkaranai,Chennai-600100.",Chennai-.
+1309,Meenakshi Sundararajan Engineering College (Autonomous),"Meenakshi Sundararajan Engineering College (Autonomous), C/O I.I.E.T Society No.363, Arcot Road, Kodambakkam, Chennai-600024.",Chennai-.
+1310,Misrimal Navajee Munoth Jain Engineering College,"Misrimal Navajee Munoth Jain Engineering College, Guru Marudhar Kesari Building, Jyothi Nagar, Thorapakkam, Chennai-600097.",Chennai-.
+1311,KCG college of Technology (Autonomous),"KCG college of Technology (Autonomous), Rajiv Gandhi Salai, Karapakkam, Chennai-600097.",Chennai-.
+1315,Sri Sivasubramaniya Nadar College of Engineering (Autonomous),"Sri Sivasubramaniya Nadar College of Engineering (Autonomous), Rajiv Gandhi Salai (OMR), Kalavakkam,Kanchipuram District-603110.",Kanchipuram -.
+1316,Agni College of Technology (Autonomous),"Agni College of Technology (Autonomous), Thalambur Off.Rajiv Gandhi Salai, Chengalpattu Taluk, Kancheepuram District-603103.",Kancheepuram -.
+1317,St. Joseph's College of Engineering (Autonomous),"St. Joseph's College of Engineering (Autonomous), Jeppiaar Nagar, Old Mamallapuram Road, Kanchipuram, Chennai-600119.",Chennai-.
+1318,T.J. Institute of Technology,"T.J. Institute of Technology, Rajiv Gandhi Salai, Karapakkam, Chennai-600097.",Chennai-.
+1319,Thangavelu Engineering College,"Thangavelu Engineering College, Rajiv Gandhi Salai, Karapakkam, Chennai-600097.",Chennai-.
+1321,Central Institute of Petrochemicals Engineering and Technology (Formerly Central Institute of Plastics Engineering and Technology) (CIPET) Guindy Chennai 600032,Central Institute of Petrochemicals Engineering and Technology (Formerly Central Institute of Plastics Engineering and Technology) (CIPET) Guindy Chennai 600032,Central Institute of Petrochemicals Engineering and Technology (Formerly Central Institute of Plastics Engineering and Technology) (CIPET) Guindy Chennai
+1322,Dhanalakshmi Srinivasan College of Engineering and Technology,"Dhanalakshmi Srinivasan College of Engineering and Technology, ECR, Poonjeri, Mamallapuram, Kanchipuram-603104.",Kanchipuram-.
+1325,St. Joseph College of Engineering,"St. Joseph College of Engineering, Trinity Campus, Nemili B Beemanthangal Village, Sriperumbudur, Kancheepuram District, Chennai-602105.",Chennai-.
+1333,Shikshaa Institute of Advanced Technologies (formerly Vi Institute of Technology),"Shikshaa Institute of Advanced Technologies (formerly Vi Institute of Technology), No. 96 Sirunkundram Post,Chengalpattu Taluk,Kancheepuram District-603108.",Kancheepuram -.
+1335,Sri Krishna Institute of Technology,"Sri Krishna Institute of Technology, Navaneedam Nagar, Panapakkam, Near Padappai, Kanchipuram-601301.",Kanchipuram-.
+1339,MAHALAKSHMI TECH CAMPUS (FORMERLY MAHALAKSHMI ENGINEERING COLLEGE - TIRUCHIRAPPALLI),"MAHALAKSHMI TECH CAMPUS (FORMERLY MAHALAKSHMI ENGINEERING COLLEGE - TIRUCHIRAPPALLI), NO.1,BHARATHIYAR STREET, PRASHANTHI NAGAR, CHROMPET, CHENNAI - 600044",CHENNAI
+1399,Chennai Institute of Technology (Autonomous) Puduper Village Nandambakkam Post Kundrathur Chennai 600069,Chennai Institute of Technology (Autonomous) Puduper Village Nandambakkam Post Kundrathur Chennai 600069,Chennai Institute of Technology (Autonomous) Puduper Village Nandambakkam Post Kundrathur Chennai
+1400,MOHAMED SATHAK A.J. ACADEMY OF ARCHITECTURE,"MOHAMED SATHAK A.J. ACADEMY OF ARCHITECTURE, IT HIGHWAY, 34, OLD MAHABALIPURAM ROAD, EGATTUR, CHENGLEPET TALUK, KANCHEEPURAM DISTRICT-603103.",KANCHEEPURAM DISTRICT-.
+1401,Adhiparasakthi Engineering College,"Adhiparasakthi Engineering College, Melmaruvathur, Cheyyur Taluk, Kancheepuram District-603319.",Kancheepuram -.
+1402,Annai Teresa College of Engineering,"Annai Teresa College of Engineering, Thirunavalur, Ulundurpet Taluk, Villupuram District-607204.",Villupuram -.
+1405,Dhanalakshmi College of Engineering,"Dhanalakshmi College of Engineering, Manimangalam Puducheri Road, Manimangalam, Manimangalam Post, Sriperumbudur Taluk, Kancheepuram District, Chennai-601301.",Chennai-.
+1407,G K M College of Engineering and Technology,"G K M College of Engineering and Technology, G K M Nagar, Alappakkam-Mappedu Road, New Perugalathur, Chennai-600063.",Chennai-.
+1408,IFET College of Engineering (Autonomous),"IFET College of Engineering (Autonomous), IFET Nagar, Gangarampalayam, Valavanur Post, Villupuram District-605108.",Villupuram -.
+1409,Karpaga Vinayaga College of Engineering and Technology,"Karpaga Vinayaga College of Engineering and Technology, G.S.T. Road, Chinna Kolambakkam, Palayanoor Post, Madurantagam Taluk, Kancheepuram Dist-603308.",Kancheepuram Dist-.
+1411,Madha Engineering College,"Madha Engineering College, Madha Nagar,Somangalam Road, Kundrathur, Kanchipuram, Chennai-600069.",Chennai-.
+1412,Mailam Engineering College,"Mailam Engineering College, Mailam, Tindivanam Taluk, Villupuram District-604304.",Villupuram -.
+1413,Sri Venkateswaraa College of Technology(Autonomous),"Sri Venkateswaraa College of Technology(Autonomous), Sirukulathur, Vadakal Village, Mathur Post, Sriperumbhudur, Kanchipuram-602105.",Kanchipuram-.
+1414,Prince Shri Venkateshwaraa Padmavathy Engineering College (Autonomous),"Prince Shri Venkateshwaraa Padmavathy Engineering College (Autonomous), Medavakkam - Mambakkam Road, Ponmar, Kanchipuram, Chennai-600127.",Chennai-.
+1415,T.S.M.Jain College of Technology,"T.S.M.Jain College of Technology, Melur,Kallakurichi Taluk,Villupuram District-606201.",Villupuram -.
+1416,Jaya Sakthi Engineering College,"Jaya Sakthi Engineering College, St.Mary's Nagar, Thiruninravur,(Near Avadi), Thiruvallur, Chennai-602024.",Chennai-.
+1419,Sri Sai Ram Engineering College (Autonomous),"Sri Sai Ram Engineering College (Autonomous), Sai Leo Nagar, Poonthandalam Village, Dharkast Post, West Tambram, Kanchipuram, Chennai-600044.",Chennai-.
+1420,Tagore Engineering College,"Tagore Engineering College, Rathinamangalam, Vandalur, Kanchipuram, Chennai-600127.",Chennai-.
+1421,V.R.S. College of Engineering and Technology,"V.R.S. College of Engineering and Technology, Arasur & Post, Ulundurpet Taluk, Villupuram District-607107.",Villupuram -.
+1422,SRM Valliammai Engineering College (Autonomous),"SRM Valliammai Engineering College (Autonomous), S.R.M. Nagar, Kattankulathur, Chengalpattu, Kancheepuram, Chennai-603203.",Chennai-.
+1423,Asan Memorial College of Engineering and Technology,"Asan Memorial College of Engineering and Technology, Asan Nagar, 9th kilometer, Chengalpattu - Mahabalipuram Highway, Post Box No.6, Chengalpattu-603001.",Chengalpattu-.
+1424,Dhaanish Ahmed College of Engineering,"Dhaanish Ahmed College of Engineering, Dhaanish Nagar, Vanchuvancherry, Padappai(Near Tambaram), Sriperumbudur Taluk, Kancheepuram District-601301.",Kancheepuram -.
+1426,Sri Ramanujar Engineering College,"Sri Ramanujar Engineering College, Vandalur, Kolapakkam, Kanchipuram, Chennai-600127.",Chennai-.
+1427,Sri Krishna Engineering College,"Sri Krishna Engineering College, Panapakkam Near Padappai Via Tambaram, Kanchipuram, Chennai-601301.",Chennai-.
+1428,E.S.College of Engineering and Technology,"E.S.College of Engineering and Technology, Chennai Trunk Road, Ayyankoilpattu, Villupuram-605602.",Villupuram-.
+1430,Maha Barathi Engineering College,"Maha Barathi Engineering College, A. Vasudevanur (post), Chinnasalem, Kallakurichi (Taluk), Villupuram-606201.",Villupuram-.
+1431,New Prince Shri Bhavani College of Engineering and Technology (Autonomous),"New Prince Shri Bhavani College of Engineering and Technology (Autonomous), Vengaivasal Main Road, Gowrivakkam, Chennai-600073.",Chennai-.
+1432,Rajalakshmi Institute of Technology (Autonomous),"Rajalakshmi Institute of Technology (Autonomous), Bangalore Highway Road, Kuthambakkam, Chennai-600124.",Chennai-.
+1434,Surya Group of Institutions,"Surya Group of Institutions, NH-45, GST Road, Vikiravandi, Villupuram-605652.",Villupuram-.
+1436,A.R.Engineering College,"A.R.Engineering College, Vadakuchipalayam, Kappiyampuliyur post, Villupuram-605601.",Villupuram-.
+1437,Rrase College of Engineering,"Rrase College of Engineering, Vanjuvancherry, Padappai, Sriperumbadur, Kancheepuram -601301.",Kancheepuram -.
+1438,Sree Krishna College of Engineering,"Sree Krishna College of Engineering, Anaicut Post, Unnai Village, Vellore-632101.",Vellore-.
+1441,A.K.T.Memorial College of Engineering and Technology,"A.K.T.Memorial College of Engineering and Technology, Neelamangalam( Post ), Kallakurichi Taluk, Villupuram District-606202.",Villupuram -.
+1442,Prince Dr. K. Vasudevan College of Engineering and Technology (Autonomous),"Prince Dr. K. Vasudevan College of Engineering and Technology (Autonomous), Medavakkam-Mambakkam Road, Ponmar, Chennai-600127.",Chennai-.
+1444,R.M.Engineering College (formerly Chendu College of Engineering and Technology),"R.M.Engineering College (formerly Chendu College of Engineering and Technology), Zamin Endathur Village, Madurantakam, Kanchipuram-603311.",Kanchipuram-.
+1445,Sri Rangapoopathi College of Engineering,"Sri Rangapoopathi College of Engineering, Alampoondi Village & Post, Gingee Taluk, Villupuram District-604151.",Villupuram -.
+1449,Saraswathy College of Engineering and Technology,"Saraswathy College of Engineering and Technology, NH-45 Main Road, Olakkur, Tindivanam, Villupuram-604307.",Villupuram-.
+1450,Loyola-ICAM College of Engineering and Technology (Autonomous),"Loyola-ICAM College of Engineering and Technology (Autonomous), Loyola College Campus, Chennai-600034.",Chennai-.
+1452,PERI Institute of Technology (Autonomous),"PERI Institute of Technology (Autonomous), Mannivakkam,Tambaram, Kancheepuram, Chennai-600048.",Chennai-.
+1501,Adhiparasakthi College of Engineering,"Adhiparasakthi College of Engineering, G.B.Nagar, Kalavai, Arcot Taluk, Vellore District-632506.",Vellore -.
+1503,Arulmigu Meenakshi Amman College of Engineering,"Arulmigu Meenakshi Amman College of Engineering, Vadamavandal Village, Namandi Post,(Near Kanchipuram),Tiruvanamalai-604410.",Tiruvanamalai-.
+1504,Arunai Engineering College (Autonomous),"Arunai Engineering College (Autonomous), Chittor-Cuddalore Raod, Mathur, Tiruvannamalai-606603.",Tiruvannamalai-.
+1505,C.Abdul Hakeem College of Engineering and Technology,"C.Abdul Hakeem College of Engineering and Technology, Hakeem Nagar, Melvisharam, Vellore -632509.",Vellore -.
+1507,Ganadipathy Tulsi's Jain Engineering College,"Ganadipathy Tulsi's Jain Engineering College, Chittoor-Cuddalore Road, Kaniyambadi, Vellore-632102.",Vellore-.
+1509,Meenakshi College of Engineering,"Meenakshi College of Engineering, 12,Vembuli Amman Koil Street, West K K Nagar, Chennai-600078.",Chennai-.
+1510,Priyadarshini Engineering College,"Priyadarshini Engineering College, Chettiyappanur Village & Post, Vaniyambadi, Vellore-635751.",Vellore-.
+1511,RANIPPETTAI ENGINEERING COLLEGE,"RANIPPETTAI ENGINEERING COLLEGE, THENKADAPPANTHANGAL, VELLORE DISTRICT 632513",VELLORE DISTRICT
+1512,S.K.P. Engineering College,"S.K.P. Engineering College, Chinnkangiyanur, Somasipadi Post, Tiruvannamalai District-606611.",Tiruvannamalai -.
+1513,Sri Balaji Chockalingam Engineering College,"Sri Balaji Chockalingam Engineering College, Irumbedu, Arni Taluk,Tiruvannamalai District-632317.",Tiruvannamalai -.
+1516,Thanthai Periyar Government Institute of Technology Bagayam Vellore District 632002,Thanthai Periyar Government Institute of Technology Bagayam Vellore District 632002,Thanthai Periyar Government Institute of Technology Bagayam Vellore
+1517,Thirumalai Engineering College,"Thirumalai Engineering College, Kilambi, Krishnapuram Post, Kanchipuram-631551.",Kanchipuram-.
+1518,Thiruvalluvar College of Engineering and Technology,"Thiruvalluvar College of Engineering and Technology, Arunachala City,Ponnur Hills, Vandavasi, Thiruvannamalai District-604505.",Thiruvannamalai -.
+1519,Bharathidasan Engineering College,"Bharathidasan Engineering College, K.Bandarapalli Post, Nattrampalli, Vellore District-635854.",Vellore -.
+1520,Kingston Engineering College,"Kingston Engineering College, Chittoor Main Road, Chiristianpet Village, Mettukulam Panchayat, Katpadi Taluk, Vellore District-632059.",Vellore -.
+1523,Global Institute of Engineering and Technology,"Global Institute of Engineering and Technology, 257/1, Bangalore-Chennai Highway,Melvisharam, Vellore-632509.",Vellore-.
+1524,Annamalaiar College Of Engineering,"Annamalaiar College Of Engineering, Chetpet-Polur Road, Polur Taluk, Thiruvannamalai District-606902.",Thiruvannamalai -.
+1525,Podhigai College of Engineering and Technology,"Podhigai College of Engineering and Technology, Salem Main Road, Adiyur Post, Tirupattur Taluk,Tirupattur, Vellore District.-635601.",Vellore .-.
+1526,Sri Krishna College of Engineering,"Sri Krishna College of Engineering, T.R.S. Campus, Sri Krishna Nagar, Tiruttani Road,Arakkonam, Vellore-631003.",Vellore-.
+1529,Oxford College of Engineering,"Oxford College of Engineering, Venmani Village, Karaipoondi Post, Polur, Tiruvannamalai-606803.",Tiruvannamalai-.
+1605,Idhaya Engineering College for Women,"Idhaya Engineering College for Women, Nainarpalayam Road,Chinna Salem, Villupuram District.-606201.",Villupuram .-.
+2005,Government College of Technology (Autonomous) Thadagam Road Coimbatore District 641013,Government College of Technology (Autonomous) Thadagam Road Coimbatore District 641013,Government College of Technology (Autonomous) Thadagam Road Coimbatore
+2006,PSG College of Technology (Autonomous) Peelamedu Coimbatore District 641004,PSG College of Technology (Autonomous) Peelamedu Coimbatore District 641004,PSG College of Technology (Autonomous) Peelamedu Coimbatore
+2007,Coimbatore Institute of Technology (Autonomous) Civil Aerodrome Post Coimbatore District 641014,Coimbatore Institute of Technology (Autonomous) Civil Aerodrome Post Coimbatore District 641014,Coimbatore Institute of Technology (Autonomous) Civil Aerodrome Post Coimbatore
+2025,Anna University Regional Campus - Coimbatore Maruthamalai Main Road Navavoor Bharathiyar University Post Somayampalayam Coimbatore District 641046,Anna University Regional Campus - Coimbatore Maruthamalai Main Road Navavoor Bharathiyar University Post Somayampalayam Coimbatore District 641046,Anna University Regional Campus - Coimbatore Maruthamalai Main Road Navavoor Bharathiyar University Post Somayampalayam Coimbatore
+2302,Sri Shanmugha College of Engineering and Technology (Autonomous),"Sri Shanmugha College of Engineering and Technology (Autonomous), Pullipalayam, Morur(PO), Sankari Taluk, Salem District-637304.",Salem -.
+2327,N.S.N. College of Engineering and Technology,"N.S.N. College of Engineering and Technology, N.S.N, Kalvi Nagar, Karur - Madurai NH-7, Manalmedu, Karur-639003.",Karur-.
+2329,Rathinam Technical Campus (Autonomous),"Rathinam Technical Campus (Autonomous), Rathinam Techzone Campus, Pollachi Road, Eachanari, Coimbatore-641021.",Coimbatore-.
+2332,Aishwarya College of Engineering and Technology,"Aishwarya College of Engineering and Technology, Errattaikarad, Paruvachi (Post), Anthiyur, Bhavani (Taluk), Erode District-638312.",Erode -.
+2338,Asian College of Engineering and Technology,"Asian College of Engineering and Technology, 294/2,Asian College Road, Kondayampalayam, Near Saravanampatti, Coimbatore-641110.",Coimbatore-.
+2341,Ganesh College of Engineering,"Ganesh College of Engineering, Attur Main Road, Mettupatti, Salem-636111.",Salem-.
+2342,Sri Ranganathar Institute of Engineering and Technology (Autonomous),"Sri Ranganathar Institute of Engineering and Technology (Autonomous), S.F No:162, Athipalayam village, Thudiyalur-kovilpalayam Road, Coimbatore-641110.",Coimbatore-.
+2343,Indian Institute of Handloom Technology Foulke's Compound Thillai Nagar Salem District 636001,Indian Institute of Handloom Technology Foulke's Compound Thillai Nagar Salem District 636001,Indian Institute of Handloom Technology Foulke's Compound Thillai Nagar Salem
+2345,Dhirajlal Gandhi College of Technology (Autonomous),"Dhirajlal Gandhi College of Technology (Autonomous), Sikkanampatty, Opposite to Airport,Omalur Taluk, Salem District-636309.",Salem -.
+2346,Shree Sathyam College of Engineering and Technology,"Shree Sathyam College of Engineering and Technology, Manjakkal Patti, Kuppanur Post, Sankari Taluk, Salem District-637301.",Salem -.
+2347,A V S College of Technology,"A V S College of Technology, Attur Main Road, Near AVS College of Arts & Science, Chinnagoundapuram, Salem-636106.",Salem-.
+2349,Dhaanish Ahmed Institute of Technology,"Dhaanish Ahmed Institute of Technology, Pitchanur Village, Coimbatore-641018.",Coimbatore-.
+2350,Jairupaa College of Engineering,"Jairupaa College of Engineering, Thottiapalayam, Kathankanni-Po, Kangayam-Tk, Tiruppur-641604.",Tiruppur-.
+2354,Pollachi Institute of Engineering and Technology,"Pollachi Institute of Engineering and Technology, 107/1, Poosaripatti Village, Pollachi to Dharapuram road, Poosaripatti(post) Pollachi, Coimbatore-642205.",Coimbatore-.
+2356,Arulmurugan College of Engineering,"Arulmurugan College of Engineering, Karvazhi Road, Thennilai, Aravakurichy Taluk, Karur-639206.",Karur-.
+2357,V.S.B. College of Engineering Technical Campus (Autonomous),"V.S.B. College of Engineering Technical Campus (Autonomous), S.F. No.91/2A,91/2B,252, 253/1, Solavampalayam Village, Kinathukadavu, Pollachi Taluk, Coimbatore District-642109.",Coimbatore -.
+2360,Suguna College of Engineering,"Suguna College of Engineering, Nehru Nagar (West), Kalapatti Road, Civil Aerodrome (Post), Coimbatore-641014.",Coimbatore-.
+2361,SASI CREATIVE SCHOOL OF ARCHITECTURE,"SASI CREATIVE SCHOOL OF ARCHITECTURE, 293/2B, ROJA RAJA GARDEN, POLLACHI MAIN ROAD, MYLERIPALAYAM, COIMBATORE-641032.",COIMBATORE-.
+2367,Arjun College of Technology,"Arjun College of Technology, 310/1B, Chettiyakkapalayam, Kinathukadavu, Coimbatore-642120.",Coimbatore-.
+2369,Government College of Engineering Chettikkarai Post Dharmapuri District 635704,Government College of Engineering Chettikkarai Post Dharmapuri District 635704,Government College of Engineering Chettikkarai Post Dharmapuri
+2377,PSG Institute of Technology and Applied Research(Autonomous),"PSG Institute of Technology and Applied Research(Autonomous), Avinashi Road,Neelambur, Sulur,Coimbatore -641062.",Coimbatore -.
+2601,Adhiyamaan College of Engineering (Autonomous),"Adhiyamaan College of Engineering (Autonomous), Aeri Campus, Dr.M.G.R.Nagar, Hosur, Krishnagiri District-635109.",Krishnagiri -.
+2602,Annai Mathammal Sheela Engineering College,"Annai Mathammal Sheela Engineering College, Erumapatty Post, Namakkal-637013.",Namakkal-.
+2603,Government College of Engineering (Autonomous) Bargur Krishnagiri District 635104,Government College of Engineering (Autonomous) Bargur Krishnagiri District 635104,Government College of Engineering (Autonomous) Bargur Krishnagiri
+2607,K S Rangasamy College of Technology (Autonomous),"K S Rangasamy College of Technology (Autonomous), K.S.R Kalvi Nagar, Thokkavadi, Tiruchengode Tk, Namakkal-637215.",Namakkal-.
+2608,M.Kumarasamy College of Engineering (Autonomous),"M.Kumarasamy College of Engineering (Autonomous), Thalavapalayam Post,Punjai Thottakkurichi Village, Karur Tk, Karur-639113.",Karur-.
+2609,Mahendra Engineering College (Autonomous),"Mahendra Engineering College (Autonomous), Mahendhirapuri, Mallasamudram West, Vadugapalayam Post,Tiruchengodu Taluk, Namakkal District-637503.",Namakkal -.
+2610,Muthayammal Engineering College (Autonomous),"Muthayammal Engineering College (Autonomous), Kakkaveri, Rasipuram (Tk), Namakkal District-637408.",Namakkal -.
+2611,Paavai Engineering College (Autonomous),"Paavai Engineering College (Autonomous), NH-7, Paavai Nagar, Pachal, Namakkal-637018.",Namakkal-.
+2612,PGP College of Engineering and Technology,"PGP College of Engineering and Technology, Namakkal-Paramathi NH 7 Road, Namakkal-637207.",Namakkal-.
+2613,K S R College of Engineering (Autonomous),"K S R College of Engineering (Autonomous), K S R Kalvi Nagar, Thokkavadi, Tiruchengode, Namakkal Dist-637215.",Namakkal Dist-.
+2614,SSM College of Engineering,"SSM College of Engineering, NH-47 Salem Main Road, Komarapalayam, Namakkal District-638183.",Namakkal -.
+2615,Government College of Engineering (Autonomous) Karuppur Salem District 636011,Government College of Engineering (Autonomous) Karuppur Salem District 636011,Government College of Engineering (Autonomous) Karuppur Salem
+2616,Sapthagiri College of Engineering,"Sapthagiri College of Engineering, NH-7, Krishnagiri Main Road,Palacode Taluk Periyanahalli Village & Post Dharmapuri District-635205.",Palacode Taluk Periyanahalli Village & Post Dharmapuri -.
+2617,Sengunthar Engineering College (Autonomous),"Sengunthar Engineering College (Autonomous), Kosavampalayam, Kumaramangalam (Post),Tiruchengode (Taluk),Namakkal District-637205.",Namakkal -.
+2618,Sona College of Technology (Autonomous),"Sona College of Technology (Autonomous), Sona Nagar, Thiagarajar Polytechnic College Road, Suramangalam (P.O),Salem District-636005.",Salem -.
+2620,Vivekanandha College of Engineering for Women (Autonomous),"Vivekanandha College of Engineering for Women (Autonomous), Sathiyanaickenpalayam Village, Elayampalayam, Tiruchengode, Namakkal District-637205.",Namakkal -.
+2621,Er. Perumal Manimekalai College of Engineering (Autonomous),"Er. Perumal Manimekalai College of Engineering (Autonomous), 17th Km Hosur - Krishnagiri NH7, Nallaganakothapalli, Near Koneripalli, Hosur Taluk, Krishnagiri District-635117.",Krishnagiri -.
+2622,V S B Engineering College (Autonomous),"V S B Engineering College (Autonomous), N.H.67, Covai Road, Karudayampalayam (Village & Post), Aravakurichi (TK), Karur-639111.",Karur-.
+2623,Mahendra College of Engineering,"Mahendra College of Engineering, 12th KM Attur Main Road, Minnampalli, Salem-636106.",Salem-.
+2624,Gnanamani College of Technology (Autonomous),"Gnanamani College of Technology (Autonomous), NH-7, A.K. Samuthiram, Pachal Post, Namakkal District-637018.",Namakkal -.
+2625,The Kavery Engineering College (Autonomous),"The Kavery Engineering College (Autonomous), M. Kalipatti, Mecheri (Post), Mettur Taluk, Salem District-636453.",Salem -.
+2627,Selvam College of Technology (Autonomous),"Selvam College of Technology (Autonomous), Salem Road NH-7, Pappinaickenpatti (Post), Ponnusamy Nagar, Namakkal (Tk & Dt)-637003.",Namakkal (Tk & Dt)-.
+2628,Paavai College of Engineering,"Paavai College of Engineering, Paavai Nagar, NH-7,Pachal, Namakkal-637018.",Namakkal-.
+2630,Chettinad College of Engineering and Technology,"Chettinad College of Engineering and Technology, NH-67, Karur to Trichy Highways, Puliyur CF, Karur-639114.",Karur-.
+2632,Mahendra Institute of Technology (Autonomous),"Mahendra Institute of Technology (Autonomous), Mahendhirapuri, Mallasamudram West, Vadugapalayam Post, Tiruchengodu Taluk, Namakkal District-637503.",Namakkal -.
+2633,Vidyaa Vikas College of Engineering and Technology,"Vidyaa Vikas College of Engineering and Technology, Varahoorampatti Village, Tiruchengode Taluk, Namakkal-637214.",Namakkal-.
+2634,Excel Engineering College (Autonomous),"Excel Engineering College (Autonomous), NH-47 Salem Main Road, Sankari West Post, Tiruchengode Taluk, Pallakapalayam, Namakkal District-637303.",Namakkal -.
+2635,CMS College of Engineering,"CMS College of Engineering, CMS Nagar, Eranapuram Post, Namakkal-637003.",Namakkal-.
+2636,AVS Engineering College,"AVS Engineering College, Military Road, Ammapet, Salem-636003.",Salem-.
+2638,Mahendra Engineering College for Women,"Mahendra Engineering College for Women, Komaramanagalam Post,Tiruchengode Taluk,Namakkal District-637205.",Namakkal -.
+2639,R P Sarathy Institute of Technology (Autonomous),"R P Sarathy Institute of Technology (Autonomous) , Poosaripatty(PO), Omalur Taluk, Salem-636305.",Salem-.
+2640,Jayalakshmi Institute of Technology,"Jayalakshmi Institute of Technology, Thoppur, Dharmapuri District-636352.",Dharmapuri -.
+2641,Varuvan Vadivelan Institute of Technology,"Varuvan Vadivelan Institute of Technology, NH 7, Krishnagiri Main Road, Gundalapatty, Dharmapuri-636703.",Dharmapuri-.
+2642,P.S.V.College of Engineering and Technology,"P.S.V.College of Engineering and Technology, Mittapalli, Balinayanapalli Post, Krishnagiri-635108.",Krishnagiri-.
+2643,Bharathiyar Institute of Engineering for Women,"Bharathiyar Institute of Engineering for Women, 43/3, Deviyakurichi, Attur Taluk,Salem District-636112.",Salem -.
+2646,Tagore Institute of Engineering and Technology,"Tagore Institute of Engineering and Technology, Salem-Chennai Bye Pass Road, Deviyakurichi (Po), Attur (Tk), Salem (Dt)-636112.",Salem (Dt)-.
+2647,J.K.K.Nataraja College of Engineering and Technology,"J.K.K.Nataraja College of Engineering and Technology, Sf No. 147/1,2,4 Komarapalayam Amani, Thattankuttai Panchayat, Tiruchengode, Namakkal-638183.",Namakkal-.
+2648,Annapoorana Engineering College (Autonomous),"Annapoorana Engineering College (Autonomous), Sankari Main Road (NH-47), Periyaseeragapadi, Salem-636308.",Salem-.
+2650,Christ The King Engineering College,"Christ The King Engineering College, Cecilia Gardens, Chikkarampalayam Village, Karamadai, Coimbatore-641104.",Coimbatore-.
+2651,Jai Shriram Engineering College(Autonomous),"Jai Shriram Engineering College(Autonomous) , Dharapuram Road, Tirupur-638660.",Tirupur-.
+2652,AL-Ameen Engineering College (Autonomous),"AL-Ameen Engineering College (Autonomous), Karundevanpalayam, Nanjai Uthukkuli Post, Erode District-638104.",Erode -.
+2653,Knowledge Institute of Technology (Autonomous),"Knowledge Institute of Technology (Autonomous), KIOT Campus, Kakapalayam (PO), Salem-637504.",Salem-.
+2656,Kangeyam Institute of Technology (Autonomous),"Kangeyam Institute of Technology (Autonomous), (formerly Builders Engineering College), EBET Knowledge Park, Erode Road Nathakadaiyur, Kangeyam, Tiruppur-638108.",Tiruppur-.
+2658,V S A Group of Institutions,"V S A Group of Institutions, NH-47 Main Road, Uthamasolapuram Post, Salem-636010.",Salem-.
+2659,Salem College of Engineering and Technology,"Salem College of Engineering and Technology, NH-68 Salem-Attur Main Road, Mettupatty Perumapalayam, Salem-636111.",Salem-.
+2673,Sree Sakthi Engineering College (Autonomous),"Sree Sakthi Engineering College (Autonomous), 899/1 & 898/2, Bettathapuram, Bilichi Village, Karamadai, Coimbatore-641104.",Coimbatore-.
+2683,Shreenivasa Engineering College,"Shreenivasa Engineering College, B.Pallipatti, Bommidi, Pappireddipatti Taluk, Dharmapuri District-635301.",Dharmapuri -.
+2702,Bannari Amman Institute of Technology (Autonomous),"Bannari Amman Institute of Technology (Autonomous), Sathy-Bhavani Road, (State Highway), Alathukombai Post, Sathyamangalam (Taluk), Erode District-638401.",Erode -.
+2704,Coimbatore Institute of Engineering and Technology (Autonomous),"Coimbatore Institute of Engineering and Technology (Autonomous), Vellimalaipattinam, Narasipuram Post, Thondamuthur Via, Coimbatore-641109.",Coimbatore-.
+2705,CSI College of Engineering,"CSI College of Engineering, Ketti Valley, The Nilgiris-643215.",The Nilgiris-.
+2706,Dr Mahalingam College of Engineering and Technology (Autonomous),"Dr Mahalingam College of Engineering and Technology (Autonomous), Mackkinaickenpatti Post, Udumalai Road, Pollachi, Coimbatore-642003.",Coimbatore-.
+2707,Erode Sengunthar Engineering College (Autonomous),"Erode Sengunthar Engineering College (Autonomous), Thudupathi, Perundurai (Tk), Erode District-638057.",Erode -.
+2708,Hindusthan College of Engineering and Technology(Autonomous),"Hindusthan College of Engineering and Technology(Autonomous), Othakkalmandapam Village, Coimbatore South Taluk, Coimbatore District-641032.",Coimbatore -.
+2709,Government College of Engineering (Formerly Institute of Road and Transport Technology) Vasavi College Post Erode District 638316,Government College of Engineering (Formerly Institute of Road and Transport Technology) Vasavi College Post Erode District 638316,Government College of Engineering (Formerly Institute of Road and Transport Technology) Vasavi College Post Erode
+2710,Karpagam College of Engineering (Autonomous),"Karpagam College of Engineering (Autonomous), S.F.No.758,759,760 Othakkal Mandapam, Coimbatore -641032.",Coimbatore -.
+2711,Kongu Engineering College (Autonomous),"Kongu Engineering College (Autonomous), Perundurai Railway Station Road,Thoppupalayam,Perundurai, Erode-638052.",Erode-.
+2712,Kumaraguru College of Technology (Autonomous),"Kumaraguru College of Technology (Autonomous), Chinnavedampatti, Coimbatore-641049.",Coimbatore-.
+2713,M.P.Nachimuthu M.Jaganathan Engineering College,"M.P.Nachimuthu M.Jaganathan Engineering College, Chennimalai, Erode-638112.",Erode-.
+2715,Nandha Engineering College (Autonomous),"Nandha Engineering College (Autonomous), 28, Chennimalaipalayam Road, Pitchandampalayam Post, Erode-638052.",Erode-.
+2716,Park College of Engineering and Technology (Autonomous),"Park College of Engineering and Technology (Autonomous), Avinashi Road (NH-47), Kaniyur,Coimbatore-641659.",Coimbatore-.
+2717,Sasurie College of Engineering,"Sasurie College of Engineering, Vijayamangalam, Tirupur District-638056.",Tirupur -.
+2718,Sri Krishna College of Engineering and Technology (Autonomous),"Sri Krishna College of Engineering and Technology (Autonomous), Sugunapuram, Kuniamuthur Post, Coimbatore-641008.",Coimbatore-.
+2719,Sri Ramakrishna Engineering College (Autonomous),"Sri Ramakrishna Engineering College (Autonomous), Vattamalaipalayam, NGGO Colony Post, Coimbatore-641022.",Coimbatore-.
+2721,Tamilnadu College of Engineering,"Tamilnadu College of Engineering, Palanisame Ravi Nagar, Karumathampatti Post, Coimbatore-641659.",Coimbatore-.
+2723,Velalar College of Engineering and Technology (Autonomous),"Velalar College of Engineering and Technology (Autonomous), Perundurai Road Thindal Post, Erode-638012.",Erode-.
+2725,Sri Ramakrishna Institute of Technology (Autonomous),"Sri Ramakrishna Institute of Technology (Autonomous), Pachapalayam, Perur Chettipalayam, Coimbatore-641010.",Coimbatore-.
+2726,SNS College of Technology (Autonomous),"SNS College of Technology (Autonomous), Sathy Main Road, Vazhiyampalayam, Saravanampatti Post, Coimbatore-641035.",Coimbatore-.
+2727,Sri Shakthi Institute of Engineering and Technology (Autonomous),"Sri Shakthi Institute of Engineering and Technology (Autonomous), Sri Shakthi Nagar, L & T By-pass Road, Chinniyampalayam Post, Coimbatore-641062.",Coimbatore-.
+2729,Nehru Institute of Engineering and Technology (Autonomous),"Nehru Institute of Engineering and Technology (Autonomous), Nehru Gardens, Thirumalayampalayam (Post), Coimbatore-641105.",Coimbatore-.
+2731,RVS College of Engineering and Technology (Autonomous),"RVS College of Engineering and Technology (Autonomous), Kumaran Kottam Campus, Kannampalayam Post, Coimbatore-641402.",Coimbatore-.
+2732,Info Institute of Engineering,"Info Institute of Engineering, S F No.194-200, N.H.209, Sathy Road, Sarakarsamakulam, Kovilpalayam, Coimbatore-641107.",Coimbatore-.
+2733,Angel College of Engineering and Technology,"Angel College of Engineering and Technology, PK Palayam PO,Dharapuram Main Road, Ugayanur village, Tiruppur-641665.",Tiruppur-.
+2735,Karpagam Institute of Technology (Autonomous),"Karpagam Institute of Technology (Autonomous), S.F. NO. 247,248, L&T Bypass Road, Seerapalayam Village, Bodipalayam Post, Coimbatore-641105.",Coimbatore-.
+2736,Dr N.G.P. Institute of Technology (Autonomous),"Dr N.G.P. Institute of Technology (Autonomous), Dr. N.G.P. Nagar, Kalapatti Road, Coimbatore-641048.",Coimbatore-.
+2737,Sri Sai Ranganathan Engineering College (Autonomous),"Sri Sai Ranganathan Engineering College (Autonomous) , Viraliyur Post, Thondamuthur(via), Coimbatore-641109.",Coimbatore-.
+2739,Sri Eshwar College of Engineering (Autonomous),"Sri Eshwar College of Engineering (Autonomous), Kondampatti Post, Vadasithur Via, Coimbatore-641202.",Coimbatore-.
+2740,Hindusthan Institute of Technology (Autonomous),"Hindusthan Institute of Technology (Autonomous), Othakkalmandapam Post, Coimbatore-641032.",Coimbatore-.
+2741,P A College of Engineering and Technology (Autonomous),"P A College of Engineering and Technology (Autonomous), Palladam Road, Pollachi, Coimbatore Dt.-642002.",Coimbatore Dt.-.
+2743,Dhanalakshmi Srinivasan College of Engineering (CBE) (Autonomous),"Dhanalakshmi Srinivasan College of Engineering (CBE) (Autonomous), NH-47, Palakkad Main Road, Navakkarai Post, Coimbatore-641105.",Coimbatore-.
+2744,Adithya Institute of Technology (Autonomous),"Adithya Institute of Technology (Autonomous), S.F.No. 348/1,349/1, Kurumbapalayam, SS Kulam(PO), Coimbatore-641107.",Coimbatore-.
+2745,Kathir College of Engineering (Autonomous),"Kathir College of Engineering (Autonomous), WISDOM TREE, Avinashi Road, Neelambur, Coimbatore-641062.",Coimbatore-.
+2747,Shree Venkateshwara Hi-Tech Engineering College (Autonomous),"Shree Venkateshwara Hi-Tech Engineering College (Autonomous), Erode-Sathy Main Road,Sri Kalaivani Nagar, Othakuthirai,K, Mettupalayam (Po), Gobichettipalayam (Tk), Erode (Dt)-638455.",Erode (Dt)-.
+2748,Surya Engineering College,"Surya Engineering College, Perundurai Road,Manalmedu, Mettukadai,Kathirampatti Post, Erode-638107.",Erode-.
+2749,Easa College of Engineering and Technology (Autonomous),"Easa College of Engineering and Technology (Autonomous), NH-47, Palakkad main Road, Navakkarai Post, Coimbatore-641105.",Coimbatore-.
+2750,KIT - Kalaignarkarunanidhi Institute of Technology (Autonomous),"KIT - Kalaignarkarunanidhi Institute of Technology (Autonomous), S.F.No. 282,S.F.No. 283 Kannampalayam Post, Coimbatore-641402.",Coimbatore-.
+2751,KGISL Institute of Technology (Autonomous),"KGISL Institute of Technology (Autonomous), 365, KGISL Campus, Thudiyalur Road, Saravanampatti, Coimbatore-641035.",Coimbatore-.
+2752,Nandha College of Technology,"Nandha College of Technology, 235, Chennimalaipalayam Road, Pitchandampalayam Post, Veppampalayam Village, Erode-638052.",Erode-.
+2753,PPG Institute of Technology,"PPG Institute of Technology, Rathnagiri Road, Saravanampatti, Coimbatore-641035.",Coimbatore-.
+2755,Nehru Institute of Technology (Autonomous),"Nehru Institute of Technology (Autonomous), Jawahar Gardens, Kaliapuram, Thirumalayampalayam, Coimbatore-641105.",Coimbatore-.
+2758,JKK Munirajah College of Technology (Autonomous),"JKK Munirajah College of Technology (Autonomous), 377/1A, Punjai Thurayampalayam, Thookkanickenpalayam (Post), Thookkanickenpalayam, Gobi (Tk), Erode-638506.",Erode-.
+2761,United Institute of Technology (Autonomous),"United Institute of Technology (Autonomous), G.Koundampalayam, Periyanaickenpalayam, Coimbatore-641020.",Coimbatore-.
+2762,Jansons Institute of Technology (Autonomous),"Jansons Institute of Technology (Autonomous), SF.NO.443/1,2, 442/1A & 442/1B Karumathampatty, Coimbatore-641659.",Coimbatore-.
+2763,Akshaya College of Engineering and Technology,"Akshaya College of Engineering and Technology, SF No.112/1CPT,114/1,115/1,116/2C, Bagavathipalayam Road,Kinathukadavu, Coimbatore-642109.",Coimbatore-.
+2764,KPR Institute of Engineering and Technology (Autonomous),"KPR Institute of Engineering and Technology (Autonomous), SF:204/2 & 204/4, Kollupalayam Village, Arasur Panchayat, Coimbatore-641407.",Coimbatore-.
+2767,SRG Engineering College,"SRG Engineering College, SH-95,Mohanur Road, Aniyapuram, Namakkal-637017.",Namakkal-.
+2768,Park College of Technology,"Park College of Technology, Prema Ravi Nagar, Karumathampatty, Coimbatore-641659.",Coimbatore-.
+2769,JCT College of Engineering and Technology (Autonomous),"JCT College of Engineering and Technology (Autonomous), Pichanur, Coimbatore South Taluk, Coimbatore-641105.",Coimbatore-.
+2770,Studyworld College of Engineering,"Studyworld College of Engineering, Alagu Nachiamman Koil Road, Palathurai Post, Coimbatore-641105.",Coimbatore-.
+2772,C M S College of Engineering and Technology,"C M S College of Engineering and Technology, Appachigoundapathy, Kumittipathy Post, Coimbatore-641032.",Coimbatore-.
+2776,R V S Technical Campus Coimbatore (Autonomous),"R V S Technical Campus Coimbatore (Autonomous), Kumaran Kottam Campus, Kannampalayam, Sulur, Coimbatore-641402.",Coimbatore-.
+2777,HINDUSTHAN COLLEGE OF ENGINEERING,"HINDUSTHAN COLLEGE OF ENGINEERING, CHENNIMALAI ROAD, INGUR, PERUNDURAI, ERODE - 638052",ERODE
+3011,University College of Engineering Tiruchirappalli (Bharathidasan Institute of Technology) Tiruchirappalli District 620024,University College of Engineering Tiruchirappalli (Bharathidasan Institute of Technology) Tiruchirappalli District 620024,University College of Engineering Tiruchirappalli (Bharathidasan Institute of Technology) Tiruchirappalli
+3016,University College of Engineering Ariyalur Kathankudikadu Village Thelur Post Ariyalur District 621704,University College of Engineering Ariyalur Kathankudikadu Village Thelur Post Ariyalur District 621704,University College of Engineering Ariyalur Kathankudikadu Village Thelur Post Ariyalur
+3018,University College of Engineering Thirukkuvalai Nagappattinam District 610204,University College of Engineering Thirukkuvalai Nagappattinam District 610204,University College of Engineering Thirukkuvalai Nagappattinam
+3019,University College of Engineering Panruti Chennai-Kumbakonam Highway Panikkankuppam Panruti Cuddalore District 607106,University College of Engineering Panruti Chennai-Kumbakonam Highway Panikkankuppam Panruti Cuddalore District 607106,University College of Engineering Panruti Chennai-Kumbakonam Highway Panikkankuppam Panruti Cuddalore
+3021,University College of Engineering Pattukkottai ECR Road Rajamadam Pattukkottai Taluk Thanjavur District 614701,University College of Engineering Pattukkottai ECR Road Rajamadam Pattukkottai Taluk Thanjavur District 614701,University College of Engineering Pattukkottai ECR Road Rajamadam Pattukkottai Taluk Thanjavur
+3410,Krishnasamy College of Engineering and Technology,"Krishnasamy College of Engineering and Technology, Nellikuppam Main Road, S.Kumarapuram, Cuddalore-607109.",Cuddalore-.
+3425,C.K. College of Engineering & Technology,"C.K. College of Engineering & Technology, Jayaram Nagar, Chellangkuppam, Cuddalore-607003.",Cuddalore-.
+3454,Sri Ramakrishna College of Engineering,"Sri Ramakrishna College of Engineering, Sri Saradha Nagar, NH - 45, Perambalur-621113.",Perambalur-.
+3456,KSK College of Engineering and Technology,"KSK College of Engineering and Technology, Thanjavur Main Road, Ammapet (Village), Dharasuram Post, Kumbakonam Taluk, Thanjavur District-612702.",Thanjavur -.
+3461,Arifa Institute of Technology,"Arifa Institute of Technology, Esanoor, Keelaiyur Post, Tirukkuvalai Taluk, Nagapattinam District-611103.",Nagapattinam -.
+3464,Government College of Engineering Gandarvakottai Road Sengipatti Thanjavur District 613402,Government College of Engineering Gandarvakottai Road Sengipatti Thanjavur District 613402,Government College of Engineering Gandarvakottai Road Sengipatti Thanjavur
+3465,Government College of Engineering Srirangam Sethurappatti Tiruchirappalli District 620012,Government College of Engineering Srirangam Sethurappatti Tiruchirappalli District 620012,Government College of Engineering Srirangam Sethurappatti Tiruchirappalli
+3466,Nelliandavar Institute of Technology,"Nelliandavar Institute of Technology, Nerunjikorai Village, Pudhupalayam, Ariyalur Taluk & District-621704.",Ariyalur Taluk & -.
+3477,SRI VIGNESH COLLEGE OF ENGINEERING AND TECHNOLOGY,"SRI VIGNESH COLLEGE OF ENGINEERING AND TECHNOLOGY, TRICHY - CHENNAI TRUNK ROAD, KOOTHUR - POST, KOOTHUR, TIRUCHIRAPPALLI, TAMIL NADU, 621216",TAMIL NADU
+3701,K Ramakrishnan College of Technology (Autonomous),"K Ramakrishnan College of Technology (Autonomous), Kariyamanickam Road, Mannachanallur Taluk, Tiruchirappalli-621112.",Tiruchirappalli-.
+3760,Sir Issac Newton College of Engineering and Technology,"Sir Issac Newton College of Engineering and Technology, Andhanapeetai Post, Pappakoil, Nagapattinam-611102.",Nagapattinam-.
+3766,Star Lion College of Engineering and Technology,"Star Lion College of Engineering and Technology, Main Road, Manankorai, Thanjavur-614206.",Thanjavur-.
+3782,OASYS Institute of Technology,"OASYS Institute of Technology, Tiruchirappalli-Thuraiyur Mani Road, Pulivalam P.O Musiri Taluk, Tiruchirappalli-621006.",Tiruchirappalli-.
+3786,M.A.M. School of Engineering (Autonomous),"M.A.M. School of Engineering (Autonomous), Trichy-Chennai Trunk Road, Siruganur, Tiruchirappalli-621105.",Tiruchirappalli-.
+3795,SRM TRP Engineering College Irungalur Manachanallur Taluk Tiruchirappalli District 621105,SRM TRP Engineering College Irungalur Manachanallur Taluk Tiruchirappalli District 621105,SRM TRP Engineering College Irungalur Manachanallur Taluk Tiruchirappalli
+3801,A.V.C. College of Engineering,"A.V.C. College of Engineering, Mannampandal, Mayiladuthurai, Nagapattinam-609305.",Nagapattinam-.
+3803,Anjalai Ammal Mahalingam Engineering College,"Anjalai Ammal Mahalingam Engineering College, Kovilvenni, Thiruvarur-614403.",Thiruvarur-.
+3804,Arasu Engineering College,"Arasu Engineering College, Chennai Main Road, Thiruvisanallur - Village, Thiruvidaimaruthur - Taluk, Kumbakonam,Thanjavur-612501.",Thanjavur-.
+3805,Dhanalakshmi Srinivasan Engineering College (Autonomous),"Dhanalakshmi Srinivasan Engineering College (Autonomous), Thuraiyur Road, Perambalur-621212.",Perambalur-.
+3806,E.G.S. Pillay Engineering College (Autonomous),"E.G.S. Pillay Engineering College (Autonomous), Old Nagore Road, Nagore Post, Nagapattinam District-611002.",Nagapattinam -.
+3807,J.J. College of Engineering and Technology,"J.J. College of Engineering and Technology, Ammapettai, Poolankulathupatti Post, Tiruchirappalli-620009.",Tiruchirappalli-.
+3808,Jayaram College of Engineering and Technology,"Jayaram College of Engineering and Technology, Karattampatty, Pagalavadi, Thuraiyur Taluk, Tiruchirappalli-621014.",Tiruchirappalli-.
+3810,MAM College of Engineering,"MAM College of Engineering, Trichy-Chennai Trunk Road, Siruganur, Tiruchirappalli-621105.",Tiruchirappalli-.
+3811,M.I.E.T. Engineering College (Autonomous),"M.I.E.T. Engineering College (Autonomous), Trichy - Pudukkottai Road, Gundur, Tiruchirappalli-620007.",Tiruchirappalli-.
+3812,Mookambigai College of Engineering,"Mookambigai College of Engineering, Srinivasa Nagar, Kalamavur (PO), Keeranur, Pudukkottai-622502.",Pudukkottai-.
+3813,Oxford Engineering College,"Oxford Engineering College, Pirattiyur, Tiruchirappalli-620009.",Tiruchirappalli-.
+3815,Pavendar Bharathidasan College of Engineering and Technology,"Pavendar Bharathidasan College of Engineering and Technology, Thanjai Natarajan Nagar, Opp. to Bharathidasan University, Pudukkottai Main Raod, Mathur, Kulathur, Pudukkottai-622515.",Pudukkottai-.
+3817,Roever Engineering College,"Roever Engineering College, Elambalur (Post), Perambalur-621212.",Perambalur-.
+3819,Saranathan College of Engineering (Autonomous),"Saranathan College of Engineering (Autonomous), Venkateswara Nagar, Edamalaipattipudur Post, Panjappur Village, Srirangam Taluk, Tiruchirappalli-620012.",Tiruchirappalli-.
+3820,Trichy Engineering College,"Trichy Engineering College, somu Nagr,Konalai, Tiruchirappalli-621132.",Tiruchirappalli-.
+3821,A.R.J College of Engineering and Technology,"A.R.J College of Engineering and Technology, Thirumakkottai Main Road, Edayarnatham Village, Sundarakkottai (PO), Mannargudi Taluk, Thiruvarur-614001.",Thiruvarur-.
+3822,Tittagudi Sengunthar Engineering College (Formerly Dr.Navalar Nedunchezhiyan College of Engineering),"Tittagudi Sengunthar Engineering College (Formerly Dr.Navalar Nedunchezhiyan College of Engineering), Raja Nagar, Vaithiyanathapuram, Tholudur, Cuddalore-606303.",Cuddalore-.
+3825,St. Joseph's College of Engineering and Technology,"St. Joseph's College of Engineering and Technology, A.S.Nagar, Ellupatti, Rawasapatti Post, Inathukanpatti Village, Thanjavur-613403.",Thanjavur-.
+3826,Kongunadu College of Engineering and Technology (Autonomous),"Kongunadu College of Engineering and Technology (Autonomous), Tholurpatti, Thottiam, Tiruchirappalli-621215.",Tiruchirappalli-.
+3829,M.A.M. College of Engineering and Technology,"M.A.M. College of Engineering and Technology, Trichy-Chennai Trunk Road, Siruganur, Manachanallur Taluk, Tiruchirappalli-621105.",Tiruchirappalli-.
+3830,K. Ramakrishnan College of Engineering (Autonomous),"K. Ramakrishnan College of Engineering (Autonomous), Kariyamanickam Road, Samayapuram, Tiruchirappalli-621112.",Tiruchirappalli-.
+3831,Indra Ganesan College of Engineering (Autonomous),"Indra Ganesan College of Engineering (Autonomous), Madurai Main Road, Manikandam, Tiruchirappalli-620012.",Tiruchirappalli-.
+3833,Parisutham Institute of Technology and Science (Autonomous),"Parisutham Institute of Technology and Science (Autonomous), NH 67 Ring Road, Nanjikottai, Thanjavur-613006.",Thanjavur-.
+3841,CARE College of Engineering (Autonomous),"CARE College of Engineering (Autonomous), No.27, Thayanoor village, Kuttapatti, Tiruchirappalli-620009.",Tiruchirappalli-.
+3843,MRK Institute of Technology,"MRK Institute of Technology, Nattarmangalam Post, Kattumannarkoil, Cuddalore-608301.",Cuddalore-.
+3844,Shivani Engineering College,"Shivani Engineering College, Poolangulathupatti (Post), Srirangam (Taluk), Tiruchirappalli-620009.",Tiruchirappalli-.
+3845,Imayam College of Engineering,"Imayam College of Engineering, Kannanur Post, Thuraiyur Taluk, Tiruchirappalli-621206.",Tiruchirappalli-.
+3846,Mother Terasa College of Engineering and Technology,"Mother Terasa College of Engineering and Technology, Mettusalai, Illuppur (Post & Taluk), Pudukkottai District-622102.",Pudukkottai -.
+3848,Vandayar Engineering College,"Vandayar Engineering College, Pulavarnatham (Post), Mariammankovil (via), Nagai Main Road, Thanjavur-613501.",Thanjavur-.
+3849,Annai College of Engineering and Technology,"Annai College of Engineering and Technology, Anakudi Road, Kovilacheri, Kumbakonam, Thanjavur District-612503.",Thanjavur -.
+3852,Sri Bharathi Engineering College for Women,"Sri Bharathi Engineering College for Women, Aranthangi Road, Kaikurichi, Alangudi Taluk, Pudukkottai-622303.",Pudukkottai-.
+3854,Mahath Amma Institute of Engineering and Technology,"Mahath Amma Institute of Engineering and Technology, Ariyur, Mathiyanaloor-Post, Annavasal Road, Illupur Taluk, Pudukkottai-622101.",Pudukkottai-.
+3855,As-Salam College of Engineering and Technology,"As-Salam College of Engineering and Technology, Thirumangalakudi-Aduthurai, Thiruvidaimaruthur, Thanjavur-612102.",Thanjavur-.
+3857,Meenakshi Ramaswamy Engineering College,"Meenakshi Ramaswamy Engineering College, M.R.Kalvi Nagar, Thathanur Post, Udayarpalayam Taluk, Ariyalur District-621804.",Ariyalur -.
+3860,St.Anne's College of Engineering and Technology,"St.Anne's College of Engineering and Technology, Anguchettypalayam, Siruvathur Post, Panruti Taluk, Cuddalore District-607110.",Cuddalore -.
+3905,Kings College of Engineering (Autonomous),"Kings College of Engineering (Autonomous), Punalkulam Village, Gandarvakkottai Taluk, Pudukkottai District-613303.",Pudukkottai -.
+3908,Mount Zion College of Engineering and Technology,"Mount Zion College of Engineering and Technology, Lena vilakku, Pilivalam Post, Pudukkottai-622507.",Pudukkottai-.
+3918,Shanmuganathan Engineering College,"Shanmuganathan Engineering College, Arasampatti, Pilivalam Post, Thirumayam Taluk, Pudukkottai District-622507.",Pudukkottai -.
+3920,Sudharsan Engineering College,"Sudharsan Engineering College, Sathiyamangalam, Kulathur Taluk, Pudukkottai District-622501.",Pudukkottai -.
+3923,MNSK College of Engineering,"MNSK College of Engineering, Dhakshinapuram Village, Vallathirakottai (Post), Alangudi Taluk, Pudukkottai-622305.",Pudukkottai-.
+3926,Chendhuran College of Engineering and Technology,"Chendhuran College of Engineering and Technology, Madurai Main Road, Lena Vilakku, Pilivalam Post, Thirumayam Taluk, Pudukkottai District-622507.",Pudukkottai -.
+4020,Anna University Regional Campus - Tirunelveli Trivandrum Road Palayamkottai Tirunelveli District 627007,Anna University Regional Campus - Tirunelveli Trivandrum Road Palayamkottai Tirunelveli District 627007,Anna University Regional Campus - Tirunelveli Trivandrum Road Palayamkottai Tirunelveli
+4023,University College of Engineering Nagercoil Nagercoil Industrial Estate Konam Kanyakumari District 629004,University College of Engineering Nagercoil Nagercoil Industrial Estate Konam Kanyakumari District 629004,University College of Engineering Nagercoil Nagercoil Industrial Estate Konam Kanyakumari
+4024,University V.O.C. College of Engineering Thoothukudi Near V.O.C. College Millerpuram Thoothukudi District 628008,University V.O.C. College of Engineering Thoothukudi Near V.O.C. College Millerpuram Thoothukudi District 628008,University V.O.C. College of Engineering Thoothukudi Near V.O.C. College Millerpuram Thoothukudi
+4669,Thamirabharani Engineering College (Autonomous),"Thamirabharani Engineering College (Autonomous), Ward - 1, Thatchanallur, Chattiram Puthukullam Village, Vepakullam - Chidhabra Nagar Road, Tirunelveli-627358.",Tirunelveli-.
+4670,Rohini College of Engineering and Technology (Autonomous),"Rohini College of Engineering and Technology (Autonomous), Palkumlam, Variyoor Post, Kanyakumari-629401.",Kanyakumari-.
+4672,Stella Mary's College of Engineering (Autonomous),"Stella Mary's College of Engineering (Autonomous), Arunthenkanvilai, Azhikal, Kanyakumari-629202.",Kanyakumari-.
+4675,Universal College of Engineering and Technology,"Universal College of Engineering and Technology, Anbagam Campus, Kadambankulam, Villakku, Radhapuram Road, Vallioor, Tirunelveli-627117.",Tirunelveli-.
+4676,Renganayagi Varatharaj College of Engineering,"Renganayagi Varatharaj College of Engineering, Salvarpatti Village & Post, Thayilpatti Via, Sivakasi Taluk, Virudhunagar-626128.",Virudhunagar-.
+4677,Arunachala Hitech Engineering College (formerly Lourdes Mount College of Engineering and Technology),"Arunachala Hitech Engineering College (formerly Lourdes Mount College of Engineering and Technology), Marthandam-Karungal Road, Chundavilai Mullanganavilai, Nattalam Post, Nattalam, Kanyakumari -629195.",Kanyakumari -.
+4678,RAMCO Institute of Technology,"RAMCO Institute of Technology, North Venganallur Village, Krishnapuram Panchayat, Rajapalayam, Virudhunagar-626117.",Virudhunagar-.
+4680,AAA College of Engineering and Technology,"AAA College of Engineering and Technology, Amathur Village, Sivakasi, Virudhunagar-626123.",Virudhunagar-.
+4686,Good Shepherd College of Engineering and Technology,"Good Shepherd College of Engineering and Technology, Maruthamparai, Kaliyal Village, Kaliyal, Kanyakumari-629151.",Kanyakumari-.
+4864,V V College of Engineering,"V V College of Engineering, V.V. Nagar, Arasur Village, Idaichivilai Post, Sathankulam Taluk, Tuticorin District, Tirunelveli-628656.",Tirunelveli-.
+4917,Sethu Institute of Technology (Autonomous),"Sethu Institute of Technology (Autonomous), Pulloor, Kariapatti, Virudhunagar-626115.",Virudhunagar-.
+4925,Sun College of Engineering and Technology,"Sun College of Engineering and Technology, Udaya Nagar, Ammandivilai & Post, Kadiyapattanam, Kanyakumari-629204.",Kanyakumari-.
+4927,Maria College of Engineering and Technology,"Maria College of Engineering and Technology, Attoor Puliyamoodu Junction, Thiruvattar P.O, Attoor, Kanyakumari-629177.",Kanyakumari-.
+4928,Mar Ephraem College of Engineering and Technology,"Mar Ephraem College of Engineering and Technology, Malankara Hills, Elavuvillai, Kanyakumari-629171.",Kanyakumari-.
+4929,M.E.T. Engineering College,"M.E.T. Engineering College, No.13/142A9/9,Mogals Garden, Chenbagaramanputhur, Thovalai Taluk, Kanyakumari district, Nagercoil-629304.",Nagercoil-.
+4931,Grace College of Engineering,"Grace College of Engineering , Chandy Nagar, Mullakkadu, Thoothukudi -628005.",Thoothukudi -.
+4932,Immanuel Arasar JJ College of Engineering,"Immanuel Arasar JJ College of Engineering, Edavilagam, Nattalam, Marthandam, Kanyakumari-629195.",Kanyakumari-.
+4933,St. Mother Theresa Engineering College,"St. Mother Theresa Engineering College, Vagaikulam, Mudivaithanendal Post, Tuticorin District-628102.",Tuticorin -.
+4934,Holy Cross Engineering College,"Holy Cross Engineering College, 7/131, Vagaikulam Srivaikuntam Express Road, Sri Mulakarai, Thannoothu Village, Srivaikuntam Taluk, Thoothukudi-628851.",Thoothukudi-.
+4938,Sivaji College of Engineering and Technology,"Sivaji College of Engineering and Technology, Manivilai Post, Kanyakumari -629171.",Kanyakumari -.
+4941,Unnamalai Institute of Technology,"Unnamalai Institute of Technology, Suba Nagar, Ayyaneri Post, Kovilpatti, Thoothukudi District-628502.",Thoothukudi -.
+4943,Satyam College of Engineering and Technology,"Satyam College of Engineering and Technology, Satyam Nagar, Kannappannalur, Aralvoimozhi, Kanyakumari District-629301.",Kanyakumari -.
+4944,Arunachala College of Engineering for Women,"Arunachala College of Engineering for Women, Thanka Gardens, Manavilai, Vellichanthai, Nagercoil, Kanyakumari District-629203.",Kanyakumari -.
+4946,DMI Engineering College,"DMI Engineering College, Kumarapuram Road, Aralvaimozhi, Kanyakumari District-629301.",Kanyakumari -.
+4949,PSN Institute of Technology and Science,"PSN Institute of Technology and Science, Melathediyoor, Palayamkottai Taluk, Tirunelveli-627152.",Tirunelveli-.
+4952,C.S.I. Institute of Technology,"C.S.I. Institute of Technology, Thovalai & PO, Kanyakumari District, Nagercoil-629302.",Nagercoil-.
+4953,Cape Institute of Technology,"Cape Institute of Technology, Rajakrishnapuram Post, Radhapuram Taluk, Levengipuram, Tirunelvei-627114.",Tirunelvei-.
+4954,Dr Sivanthi Aditanar College of Engineering,"Dr Sivanthi Aditanar College of Engineering, Tirunelveli Road, Tiruchendur, Thoothukudi-628215.",Thoothukudi-.
+4955,Francis Xavier Engineering College (Autonomous),"Francis Xavier Engineering College (Autonomous), 103 G2, By Pass Road, Vannarpettai, Tirunelveli-627003.",Tirunelveli-.
+4956,Jayamatha Engineering College,"Jayamatha Engineering College, Thirurajapuram Muppandal, Aralvaimozhi, Kanyakumari-629301.",Kanyakumari-.
+4957,Jayaraj Annapackiam CSI College of Engineering,"Jayaraj Annapackiam CSI College of Engineering, Margoschis Nagar, Nazareth, Thoothukudi District-628617.",Thoothukudi -.
+4959,Kamaraj College of Engineering and Technology (Autonomous),"Kamaraj College of Engineering and Technology (Autonomous), S.P.G.C.Nagar Post Box12, K.Vellakulam, Virudhunagar-626001.",Virudhunagar-.
+4960,Mepco Schlenk Engineering College (Autonomous),"Mepco Schlenk Engineering College (Autonomous), Sivakasi,Mepco Engineering College Post,Virudhunagar District-626005.",Virudhunagar -.
+4961,Nellai College of Engineering,"Nellai College of Engineering , Maruthakulam P.O, Nanguneri Taluk, Tirunelveli-627151.",Tirunelveli-.
+4962,National Engineering College (Autonomous),"National Engineering College (Autonomous), K.R. Nagar, Nalattinputhur, Kovilpatti, Tuticorin District-628503.",Tuticorin -.
+4964,PSN College of Engineering and Technology (Autonomous) Melathediyoor Tirunelveli-627 152,PSN College of Engineering and Technology (Autonomous) Melathediyoor Tirunelveli-627 152,PSN College of Engineering and Technology (Autonomous) Melathediyoor Tirunelveli-627 152
+4965,P.S.R. Engineering College (Autonomous),"P.S.R. Engineering College (Autonomous), Appayanaickenpatty, Sevalpatty, Sivakasi, Virudhunagar District -626140.",Virudhunagar  -.
+4966,PET Engineering College,"PET Engineering College, Thiruchendur Road, Vallioor, Tirunelveli -627117.",Tirunelveli -.
+4967,S. Veerasamy Chettiar College of Engineering and Technology,"S. Veerasamy Chettiar College of Engineering and Technology, S.V.Nagar, Puliangudi (Post), Sivagiri (Taluk), Tirunelveli District-627855.",Tirunelveli -.
+4968,Sardar Raja College of Engineering,"Sardar Raja College of Engineering, Raja Nagar, Alangulam, Tirunelveli Distict-627808.",Tirunelveli Distict-.
+4969,SCAD College of Engineering and Technology,"SCAD College of Engineering and Technology, Scad Nagar, Cheranmahadevi, Tirunelveli-627414.",Tirunelveli-.
+4970,Sree Sowdambika College of Engineering,"Sree Sowdambika College of Engineering, Chettikurichi, Aruppukottai, Virudhunagar-626134.",Virudhunagar-.
+4971,St. Xavier's Catholic College of Engineering (Autonomous),"St. Xavier's Catholic College of Engineering (Autonomous), Chunkankadai, Kanyakumari District, Nagercoil-629003.",Nagercoil-.
+4974,Government College of Engineering Tirunelveli District 627007,Government College of Engineering Tirunelveli District 627007,Government College of Engineering Tirunelveli
+4975,Dr G.U. Pope College of Engineering,"Dr G.U. Pope College of Engineering, Pope Nagar, Sawyerpuram, Thoothukudi-628251.",Thoothukudi-.
+4976,Infant Jesus College of Engineering,"Infant Jesus College of Engineering, Kamarajar Nagar, Tirunelveli-Thoothukudi Highway (NH-7A), Keelavallanadu Village, Ellanayakkan Patti Post, Srivaikundam Taluk, Thoothukudi District-628851.",Thoothukudi -.
+4977,Narayanaguru College of Engineering,"Narayanaguru College of Engineering, Chittadavu, Manjalumoodu, Vilavancode Taluk, Kuzhithurai, Kanyakumari District-629151.",Kanyakumari -.
+4978,Udaya School of Engineering,"Udaya School of Engineering, Udaya Nagar, Vellamadi Junction,Ammandivilai Post, Kanyakumarai District, Nagercoil-629204.",Nagercoil-.
+4980,Einstein College of Engineering,"Einstein College of Engineering, Sir.C.V.Raman Nagar, Seethaparpanallur, Tirunelveli-627012.",Tirunelveli-.
+4981,Ponjesly College of Engineering,"Ponjesly College of Engineering, Near Parvathipuram, Alamparai, Veturnimadam Post, Nagercoil-629003.",Nagercoil-.
+4982,Vins Christian College of Engineering,"Vins Christian College of Engineering, Vins Nagar, Chunkankadai, Nagercoil, Kanyakumari-629807.",Kanyakumari-.
+4983,Lord Jegannath College of Engineering and Technology,"Lord Jegannath College of Engineering and Technology, PSN Nagar, Ramanathichanputhur, Marungoor, Kanyakumari District, Nagercoil-629402.",Nagercoil-.
+4984,MARTHANDAM COLLEGE OF ENGINEERING AND TECHNOLOGY,"MARTHANDAM COLLEGE OF ENGINEERING AND TECHNOLOGY, P.M.VILLAGE ROAD, KUTTAKUZHI, VEEYANNOOR POST, MARTHANDAM, KANYAKUMARI DISTRICT - 629177",KANYAKUMARI DISTRICT
+4986,NOORUL ISLAM COLLEGE OF ENGINEERING AND TECHNOLOGY,"NOORUL ISLAM COLLEGE OF ENGINEERING AND TECHNOLOGY, PUNKARAI, THIRUVITHANCODE (PO), KANYAKUMARI-629174.",KANYAKUMARI-.
+4989,PSN Engineering College,"PSN Engineering College, Melathediyoor, Palayamkottai, Tirunelveli-627152.",Tirunelveli-.
+4992,Bethlahem Institute of Engineering,"Bethlahem Institute of Engineering, Nadutheri, Karungal, Kanyakumari-629157.",Kanyakumari-.
+4993,Loyola Institute of Technology and Science,"Loyola Institute of Technology and Science, P.Bo. No.2, Thovalai - Rajavoor Road, Loyola Nagar, Theroor Village, Thovalai, Kanyakumari District-629302.",Kanyakumari -.
+4994,J.P. College of Engineering,"J.P. College of Engineering, College Road, Ayikudy, Tenkasi Taluk, Tirunelveli District-627852.",Tirunelveli -.
+4996,Sri Vidya College of Engineering and Technology,"Sri Vidya College of Engineering and Technology, Sivakasi Main Road, P.Kumaralingapuram, Virudhunagar-626005.",Virudhunagar-.
+4998,Mahakavi Bharathiyar College of Engineering and Technology,"Mahakavi Bharathiyar College of Engineering and Technology, Kovil Nagar, Vasudevanallur, Sivagiri Taluk, Tirunelveli District -627758.",Tirunelveli  -.
+4999,Annai Vailankanni College of Engineering,"Annai Vailankanni College of Engineering, AVK Nagar, Pothaiyadisalai Pottalkulam, Azhagappapuram PO, Kanyakumari District, Nagercoil-629401.",Nagercoil-.
+5008,Thiagarajar College of Engineering (Autonomous) Tirupparankundram Madurai District 625015,Thiagarajar College of Engineering (Autonomous) Tirupparankundram Madurai District 625015,Thiagarajar College of Engineering (Autonomous) Tirupparankundram Madurai
+5009,Government College of Engineering Melachokkanathapuram Bodinayakkanur Theni District 625582,Government College of Engineering Melachokkanathapuram Bodinayakkanur Theni District 625582,Government College of Engineering Melachokkanathapuram Bodinayakkanur Theni
+5010,Anna University Regional Campus - Madurai Kanyakumari National Highway Keelakuilkudi Madurai District 625019,Anna University Regional Campus - Madurai Kanyakumari National Highway Keelakuilkudi Madurai District 625019,Anna University Regional Campus - Madurai Kanyakumari National Highway Keelakuilkudi Madurai
+5012,Central Electrochemical Research Institute CECRI) Karaikudi Sivagangai District 630006,Central Electrochemical Research Institute CECRI) Karaikudi Sivagangai District 630006,Central Electrochemical Research Institute CECRI) Karaikudi Sivagangai
+5017,University College of Engineering Ramanathapuram Pullangudi Ramanathapuram District 623513,University College of Engineering Ramanathapuram Pullangudi Ramanathapuram District 623513,University College of Engineering Ramanathapuram Pullangudi Ramanathapuram
+5022,University College of Engineering Dindigul Mangarai Pirivu Reddiyarchathiram Dindigul District 624622,University College of Engineering Dindigul Mangarai Pirivu Reddiyarchathiram Dindigul District 624622,University College of Engineering Dindigul Mangarai Pirivu Reddiyarchathiram Dindigul
+5502,Sri Raajaraajan College of Engineering and Technology,"Sri Raajaraajan College of Engineering and Technology, No.146/4B1, Amaravathi Village, Amaravathypudhur(Post), Karaikudi Taluk, Sivagangai District-630301.",Sivagangai -.
+5530,SSM Institute of Engineering and Technology (Autonomous),"SSM Institute of Engineering and Technology (Autonomous), Kuttathupatti Village, Begambur Post, Dindigul Taluk & District-624002.",Dindigul Taluk & -.
+5532,Vaigai College of Engineering,"Vaigai College of Engineering, Therkutheru, Melur Taluk, Madurai-625122.",Madurai-.
+5533,Karaikudi Institute of Technology & Karaikudi Institute of Management,"Karaikudi Institute of Technology & Karaikudi Institute of Management, Keeranipatti Village, Thalakkavur Panchayat, Karaikudi, Sivaganga-630307.",Sivaganga-.
+5536,Mangayarkarasi College of Engineering,"Mangayarkarasi College of Engineering, 7-1-139, 1st Street, Mangayarkarasi Nagar, Paravai, Madurai-625402.",Madurai-.
+5537,Jainee College of Engineering and Technology,"Jainee College of Engineering and Technology, Dindigul-Theni Main Road, (NHB Extn.), Aathupattiprivu, Veerakkal B.P.O.N. Panjampatti Post, Dindigul-624303.",Dindigul-.
+5545,G.T.N COLLEGE OF TECHNOLOGY,"G.T.N COLLEGE OF TECHNOLOGY, OLD KARUR ROAD, DINDIGUL - 624005",DINDIGUL
+5546,Jamal Mohamed College of Engineering,"Jamal Mohamed College of Engineering, NH-45, Trichy Road, Morepatty, Vadamadurai, Dindigul - 624802",Dindigul
+5703,Christian College of Engineering and Technology,"Christian College of Engineering and Technology, Near Check Post, Oddanchatram, Dindigul-624619.",Dindigul-.
+5832,N.P.R College of Engineering and Technology (Autonomous),"N.P.R College of Engineering and Technology (Autonomous), Punnappatti Village, Uluppakudi, Natham, Dindigul District-624401.",Dindigul -.
+5842,SRM Madurai College for Engineering and Technology,"SRM Madurai College for Engineering and Technology, Pottapalayam Village, Manamadurai Taluk, Sivagangai District-630611.",Sivagangai -.
+5851,Veerammal Engineering College,"Veerammal Engineering College, PVP Nagar, K.Singrakottai, Dindigul-624708.",Dindigul-.
+5862,RVS School of Engineering and Technology,"RVS School of Engineering and Technology, (Formerly R V S Educational Trust's Group of Institutions), RVS Nagar, N.Paraipatti Post, Dindigul-624005.",Dindigul-.
+5865,Nadar Saraswathi College of Engineering and Technology,"Nadar Saraswathi College of Engineering and Technology, Vadapudupatti, Annanji Post, Theni -625531.",Theni -.
+5901,Alagappa Chettair Government College of Engineering and Technology (Autonomous) Karaikudi Sivagangai District 630004,Alagappa Chettair Government College of Engineering and Technology (Autonomous) Karaikudi Sivagangai District 630004,Alagappa Chettair Government College of Engineering and Technology (Autonomous) Karaikudi Sivagangai
+5902,Bharath Niketan Engineering College,"Bharath Niketan Engineering College, Shri Gowri Nagar, Thimmarasanaickanoor, Aundipatti, Theni District-625536.",Theni -.
+5904,K.L.N.College of Engineering (Autonomous),"K.L.N.College of Engineering (Autonomous), Madurai - Nedunkulam Road, Pottapalayam, Sivagangai District-630611.",Sivagangai -.
+5907,Mohamed Sathak Engineering College (Autonomous),"Mohamed Sathak Engineering College (Autonomous), Sathak Nagar, East Coast Road, Pudhu Mayakulam, Kilakarai, Ramanathapuram District-623806.",Ramanathapuram -.
+5910,PSNA College of Engineering and Technology (Autonomous),"PSNA College of Engineering and Technology (Autonomous), Kothandaraman Nagar, Muthanampatti (PO), Dindigul-624622.",Dindigul-.
+5911,P.T.R. College of Engineering and Technology,"P.T.R. College of Engineering and Technology, Thanapandiyan Nagar, Madurai - Tirumangalam Road, Madurai-625008.",Madurai-.
+5912,Pandian Saraswathi Yadav Engineering College,"Pandian Saraswathi Yadav Engineering College, Arasanoor Village, Thirumansolai Post, Sivaganagi District-630561.",Sivaganagi -.
+5913,R.V.S. College of Engineering,"R.V.S. College of Engineering, RVS Nagar, Karur Road, N.Paraipatti Post, Dindigul-624005.",Dindigul-.
+5914,Solamalai College of Engineering (Autonomous),"Solamalai College of Engineering (Autonomous), S.V Raja Nagar, Veerapanjan, Madurai-625020.",Madurai-.
+5915,SACS M.A.V.M.M. Engineering College,"SACS M.A.V.M.M. Engineering College, 446, Melur - Alagarkoil Road, Kidaripatti (PO), Alagarkoil Via, Melur Taluk, Madurai-625301.",Madurai-.
+5919,St. Michael College of Engineering and Technology,"St. Michael College of Engineering and Technology, St. Santhiagaper Nagar, Kalayarkoil, Sivaganga District-630551.",Sivaganga -.
+5921,Syed Ammal Engineering College (Autonomous),"Syed Ammal Engineering College (Autonomous), Dr. E.M.Abdullah Campus, Lanthai, Achunthanvayal Post, Ramanathapuram-623502.",Ramanathapuram-.
+5930,SBM College of Engineering and Technology,"SBM College of Engineering and Technology, SBM Nagar, Thamaraipadi(PO), Trichy Road, Dindigul-624005.",Dindigul-.
+5935,Fatima Michael College of Engineering and Technology,"Fatima Michael College of Engineering and Technology, Senkottai Village, Kalimangalam Panchayat,Sivaganga Main Road, Madurai-625020.",Madurai-.
+5942,Ultra College of Engineering and Technology,"Ultra College of Engineering and Technology , 69/1, Ultra Nagar, Kodikulam I Bit, Madurai - Chennai Highway, Madurai-625104.",Madurai-.
+5986,Velammal College of Engineering and Technology (Autonomous),"Velammal College of Engineering and Technology (Autonomous), Velammal Nagar, Viraganoor, Madurai -625009.",Madurai -.
+5988,Theni Kammavar Sangam College of Technology,"Theni Kammavar Sangam College of Technology, Theni Main road, Koduvilarpatti (PO), Veerapandi(Via), Theni District-625534.",Theni -.
+5990,Latha Mathavan Engineering College,"Latha Mathavan Engineering College, Latha Mathavan Nagar, Kidaripatti, Melur Taluk, Madurai-625301.",Madurai-.

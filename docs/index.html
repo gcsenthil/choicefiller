@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ChoiceFiller</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="min-h-screen w-screen overflow-x-hidden bg-slate-100 text-slate-900">
+    <div class="w-full px-3 py-4 sm:px-5 lg:px-8 xl:px-10 2xl:px-12">
+      <header class="rounded-2xl bg-gradient-to-r from-cyan-700 via-teal-700 to-emerald-700 p-6 text-white shadow-lg">
+        <p class="text-xs uppercase tracking-[0.2em] text-cyan-100">Counselling 2026 Planner</p>
+        <h1 class="mt-1 text-2xl font-bold sm:text-3xl">ChoiceFiller</h1>
+        <p class="mt-2 max-w-3xl text-sm text-cyan-100 sm:text-base">
+          Select city, college, course, caste, and your expected rank or mark. Get top recommendations with
+          probability and build a shortlist of up to 200 choices.
+        </p>
+      </header>
+
+      <section class="mt-4 rounded-2xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-950 shadow-sm">
+        <p class="font-semibold">Disclaimer</p>
+        <p class="mt-1 leading-6">
+          This tool is only a guidance aid based on historical counselling data and simple forecasting logic. It is
+          not an official TNEA prediction, guarantee of admission, or substitute for checking current counselling
+          rules, seat matrix, reservation policy, and official cutoff publication.
+        </p>
+      </section>
+
+      <main class="mt-5 grid gap-5 xl:grid-cols-12">
+        <section class="rounded-2xl bg-white p-5 shadow-sm ring-1 ring-slate-200 xl:col-span-4 2xl:col-span-3">
+          <h2 class="text-lg font-semibold">Filters</h2>
+
+          <div class="mt-4 space-y-4">
+            <div>
+              <label class="mb-1 block text-sm font-medium">Input Type</label>
+              <div class="grid grid-cols-2 gap-2 rounded-lg bg-slate-100 p-1 text-sm" id="modeSwitch">
+                <button data-mode="mark" class="rounded-md bg-slate-900 px-3 py-2 text-white">Mark</button>
+                <button data-mode="rank" class="rounded-md px-3 py-2 text-slate-700">Rank</button>
+              </div>
+            </div>
+
+            <div>
+              <label id="userValueLabel" class="mb-1 block text-sm font-medium">Your Cutoff Mark</label>
+              <input
+                id="userValue"
+                type="number"
+                min="0"
+                max="200"
+                step="0.25"
+                value="175"
+                class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-cyan-600 focus:outline-none"
+              />
+            </div>
+
+            <div>
+              <label class="mb-1 block text-sm font-medium">Caste / Community</label>
+              <select id="caste" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm"></select>
+            </div>
+
+            <div>
+              <p class="mb-1 block text-sm font-medium">Years to Display (Latest selected year used for probability)</p>
+              <div id="years" class="grid grid-cols-3 gap-2 text-sm"></div>
+            </div>
+
+            <div>
+              <label class="mb-1 block text-sm font-medium">Ranking Style</label>
+              <select id="rankingStyle" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm">
+                <option value="balanced">Balanced</option>
+                <option value="safe">Best Chance (Safe)</option>
+                <option value="ambitious" selected>Top Colleges (Ambitious)</option>
+              </select>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label class="mb-1 block text-sm font-medium">Min Probability (%)</label>
+                <input id="minProbability" type="number" value="5" min="0" max="100" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+              </div>
+              <div>
+                <label class="mb-1 block text-sm font-medium">Show Top</label>
+                <input id="resultLimit" type="number" value="100" min="10" max="300" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+              </div>
+            </div>
+
+            <div>
+              <label class="mb-1 block text-sm font-medium">Shortlist Capacity</label>
+              <select id="shortlistLimit" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm">
+                <option>100</option>
+                <option selected>200</option>
+              </select>
+            </div>
+
+            <div class="rounded-xl border border-slate-200 p-3">
+              <p class="text-sm font-semibold">City Filter</p>
+              <input id="citySearch" placeholder="Search city" class="mt-2 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+              <div class="mt-2 flex gap-2 text-xs">
+                <button id="citySelectAll" class="rounded bg-slate-200 px-2 py-1">Select all shown</button>
+                <button id="cityClear" class="rounded bg-slate-200 px-2 py-1">Clear</button>
+              </div>
+              <div id="cityList" class="mt-2 max-h-40 space-y-1 overflow-auto"></div>
+            </div>
+
+            <div class="rounded-xl border border-slate-200 p-3">
+              <p class="text-sm font-semibold">Course Filter</p>
+              <input id="courseSearch" placeholder="Search course" class="mt-2 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+              <div class="mt-2 flex gap-2 text-xs">
+                <button id="courseSelectAll" class="rounded bg-slate-200 px-2 py-1">Select all shown</button>
+                <button id="courseClear" class="rounded bg-slate-200 px-2 py-1">Clear</button>
+              </div>
+              <div id="courseList" class="mt-2 max-h-44 space-y-1 overflow-auto"></div>
+            </div>
+
+            <div class="rounded-xl border border-slate-200 p-3">
+              <p class="text-sm font-semibold">College Filter</p>
+              <input id="collegeSearch" placeholder="Search college" class="mt-2 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+              <div class="mt-2 flex gap-2 text-xs">
+                <button id="collegeSelectAll" class="rounded bg-slate-200 px-2 py-1">Select all shown</button>
+                <button id="collegeClear" class="rounded bg-slate-200 px-2 py-1">Clear</button>
+              </div>
+              <div id="collegeList" class="mt-2 max-h-52 space-y-1 overflow-auto"></div>
+            </div>
+
+            <button id="runFilter" class="w-full rounded-lg bg-cyan-700 px-4 py-2 text-sm font-semibold text-white hover:bg-cyan-800">
+              Refresh Now (Optional)
+            </button>
+            <p class="text-xs text-slate-500">Filters now apply automatically while you type/select.</p>
+          </div>
+        </section>
+
+        <section class="space-y-5 xl:col-span-8 2xl:col-span-9">
+          <div class="rounded-2xl bg-white p-5 shadow-sm ring-1 ring-slate-200">
+            <div class="grid gap-3 sm:grid-cols-3">
+              <div class="rounded-xl bg-cyan-50 p-3">
+                <p class="text-xs text-slate-600">High Chance</p>
+                <p id="metricHigh" class="text-2xl font-bold text-cyan-800">0</p>
+              </div>
+              <div class="rounded-xl bg-emerald-50 p-3">
+                <p class="text-xs text-slate-600">Good Chance</p>
+                <p id="metricGood" class="text-2xl font-bold text-emerald-800">0</p>
+              </div>
+              <div class="rounded-xl bg-amber-50 p-3">
+                <p class="text-xs text-slate-600">Average Probability</p>
+                <p id="metricAvg" class="text-2xl font-bold text-amber-800">0%</p>
+              </div>
+            </div>
+            <p id="resultSummary" class="mt-3 text-sm text-slate-600"></p>
+          </div>
+
+          <div class="rounded-2xl bg-white p-5 shadow-sm ring-1 ring-slate-200">
+            <div class="mb-3 flex flex-wrap items-center justify-between gap-2">
+              <h2 class="text-lg font-semibold">Top Recommendations</h2>
+              <button id="addSelected" class="rounded-lg bg-slate-900 px-4 py-2 text-sm font-semibold text-white hover:bg-slate-800">
+                Add Selected to Shortlist
+              </button>
+            </div>
+            <div class="mb-3 grid items-start gap-2 md:grid-cols-4">
+              <input id="gridSearch" placeholder="Search college / course / code / city" class="h-11 rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+              <div class="rounded-lg border border-slate-300 px-3 py-2 text-sm">
+                <p class="mb-2 text-xs font-semibold text-slate-600">Likelihood Filter</p>
+                <div id="gridBandFilters" class="flex flex-wrap gap-2"></div>
+              </div>
+              <input id="gridMinProb" type="number" min="0" max="100" placeholder="Min prob %" class="h-11 rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+              <input id="gridMaxProb" type="number" min="0" max="100" placeholder="Max prob %" class="h-11 rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+            </div>
+            <p class="mb-4 text-xs leading-5 text-slate-500">Reference cutoff is the selected year's closing cutoff used to calculate probability.</p>
+            <div id="recommendationCards" class="space-y-3 md:hidden"></div>
+            <div class="hidden overflow-x-auto md:block">
+              <table class="min-w-full border-collapse text-sm">
+                <thead>
+                  <tr class="border-b border-slate-200 bg-slate-50 text-left">
+                    <th class="px-2 py-2">Pick</th>
+                    <th class="px-2 py-2">College Code</th>
+                    <th class="px-2 py-2">College</th>
+                    <th class="px-2 py-2">Branch Code</th>
+                    <th class="px-2 py-2">City</th>
+                    <th class="px-2 py-2">Course</th>
+                    <th id="refCutoffHeader" class="px-2 py-2">Reference Cutoff</th>
+                    <th id="recYearHeader2025" class="px-2 py-2">2025</th>
+                    <th id="recYearHeader2024" class="px-2 py-2">2024</th>
+                    <th id="recYearHeader2023" class="px-2 py-2">2023</th>
+                    <th class="px-2 py-2 bg-sky-50 text-sky-900">Projected 2026</th>
+                    <th class="px-2 py-2">Gap vs 2025</th>
+                    <th class="px-2 py-2">Probability</th>
+                    <th class="px-2 py-2">Forecast Probability</th>
+                    <th class="px-2 py-2">Likelihood</th>
+                  </tr>
+                </thead>
+                <tbody id="recommendationBody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-white p-5 shadow-sm ring-1 ring-slate-200">
+            <div class="mb-3 flex flex-wrap items-center justify-between gap-2">
+              <h2 class="text-lg font-semibold">ChoiceFiller Shortlist</h2>
+              <div class="flex gap-2">
+                <button id="clearShortlist" class="rounded-lg bg-slate-200 px-3 py-2 text-sm font-semibold text-slate-700">Clear</button>
+                <button id="downloadShortlist" class="rounded-lg bg-emerald-700 px-3 py-2 text-sm font-semibold text-white">Download CSV</button>
+              </div>
+            </div>
+            <p id="shortlistSummary" class="mb-3 text-sm text-slate-600">0 selected</p>
+            <div id="shortlistCards" class="space-y-3 md:hidden"></div>
+            <div class="hidden overflow-x-auto md:block">
+              <table class="min-w-full border-collapse text-sm">
+                <thead>
+                  <tr class="border-b border-slate-200 bg-slate-50 text-left">
+                    <th class="px-2 py-2">Choice Order</th>
+                    <th class="px-2 py-2">College Code</th>
+                    <th class="px-2 py-2">College</th>
+                    <th class="px-2 py-2">Branch Code</th>
+                    <th class="px-2 py-2">City</th>
+                    <th class="px-2 py-2">Course</th>
+                    <th id="shortlistRefCutoffHeader" class="px-2 py-2">Reference Cutoff</th>
+                    <th id="shortYearHeader2025" class="px-2 py-2">2025</th>
+                    <th id="shortYearHeader2024" class="px-2 py-2">2024</th>
+                    <th id="shortYearHeader2023" class="px-2 py-2">2023</th>
+                    <th class="px-2 py-2 bg-sky-50 text-sky-900">Projected 2026</th>
+                    <th class="px-2 py-2">Gap vs 2025</th>
+                    <th class="px-2 py-2">Probability</th>
+                    <th class="px-2 py-2">Forecast Probability</th>
+                    <th class="px-2 py-2">Reorder</th>
+                  </tr>
+                </thead>
+                <tbody id="shortlistBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
